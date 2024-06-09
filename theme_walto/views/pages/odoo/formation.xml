@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="formation_view" model="ir.ui.view">
+        <field name="name">Formation</field>
+        <field name="type">qweb</field>
+        <field name="key">theme_walto.formation_view</field>
+        <field name="arch" type="xml">
+            <t name="Formation" priority="29" t-name="theme_walto.formation_view">
+                <t t-call="website.layout">
+                    <div id="wrap">
+                        <t t-call="theme_walto.page_title">
+                            <t t-set="page_title" t-valuef="Formation"></t>
+                        </t>
+
+                        <section class="dt-section">
+                            <div class="container">
+                                <div class="row align-items-center">
+                                    <div class="col col-12 col-lg-6 col-xl-5" data-custom-animations="true"
+                                         data-ca-options='{"triggerHandler": "inview", "animationTarget": "all-childs", "duration": "1800", "delay": "180", "ease": "power4.out", "direction": "forward", "initValues": {"x" : 35, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 0} , "animations": {"x" : 0, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 1}}'>
+                                        <div class="ld-fancy-heading">
+                                            <p class="ld-fh-element mb-2 fs-5 text-body text-justify">
+                                                Chez Walto, nous croyons en l'importance de la formation pour maximiser l'utilisation de votre système Odoo et atteindre vos objectifs commerciaux. Nous proposons une variété de programmes de formation conçus pour répondre aux besoins spécifiques de votre entreprise, que vous soyez débutant ou utilisateur expérimenté.
+                                            </p>
+
+                                        </div>
+                                    </div>
+                                    <div class="col col-12 col-lg-6 offset-xl-1 d-none d-lg-block">
+                                        <div class="dt-imggrp-container position-relative mb-3 transition-all">
+                                            <div class="dt-imggrp-single d-flex position-relative">
+                                                <div class="dt-imggrp-img-container w-100 position-relative d-inline-flex align-items-center justify-content-start">
+                                                    <figure class="w-100">
+                                                        <img class="rounded-3 w-100" src="/theme_walto/static/src/img/svg/pages/formation.svg" alt="Walto - Formation"/>
+                                                    </figure>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="py-5 mt-0 py-lg-7 mt-lg-6">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col col-12 text-center mb-5 z-1" data-custom-animations="true"
+                                         data-ca-options='{"triggerHandler": "inview", "animationTarget": "all-childs", "duration": "1800", "delay": "180", "ease": "power4.out", "direction": "forward", "initValues": {"y" : 30, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 0} , "animations": {"y" : 0, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 1}}'>
+                                        <div class="ld-fancy-heading dt-highlight-classic dt-highlight-grow-left">
+                                            <div class="h1 ld-fh-element mb-2 position-relative">Nos Programmes de
+
+                                                <mark class="dt-highlight">
+                                                    <span class="dt-highlight-txt">
+                                                        <b class="dt-text-primary">Formation</b>
+                                                    </span>
+                                                    <span class="bottom-0 start-0 bg-dim-primary dt-highlight-inner"></span>
+                                                </mark>
+
+                                                <figure class="position-absolute title_shape d-none d-lg-block">
+                                                    <img width="100" src="/theme_walto/static/src/img/svg/corner_1.svg" alt="Walto - shape"/>
+                                                </figure>
+                                            </div>
+                                            <p class="lead text-muted">Une Approche Personnalisée pour Votre Succès</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row align-items-stretch">
+                                    <div class="col col-12 col-md-6 mb-4">
+                                        <div class="iconbox text-align-default border shadow-md h-100 iconbox-shadow-hover iconbox-md position-relative flex-column align-items-center justify-content-center text-center bg-white transition-all py-4 px-3">
+                                            <div class="iconbox-icon-wrap">
+                                                <span class="iconbox-icon-container mb-3 rounded-circle fs-3 bg-dim-purple">
+                                                    <span class="iconbox-icon-hover-bg w-100 h-100 position-absolute top-0 left-0 rounded-inherit transition-opacity opacity-0 bg-purple-200"></span>
+                                                    <svg class="w-35" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Pro 6.3.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. -->
+                                                        <path d="M320 32c-8.1 0-16.1 1.4-23.7 4.1L15.8 137.4C6.3 140.9 0 149.9 0 160s6.3 19.1 15.8 22.6l57.9 20.9C57.3 229.3 48 259.8 48 291.9v28.1c0 28.4-10.8 57.7-22.3 80.8c-6.5 13-13.9 25.8-22.5 37.6C0 442.7-.9 448.3 .9 453.4s6 8.9 11.2 10.2l64 16c4.2 1.1 8.7 .3 12.4-2s6.3-6.1 7.1-10.4c8.6-42.8 4.3-81.2-2.1-108.7C90.3 344.3 86 329.8 80 316.5V291.9c0-30.2 10.2-58.7 27.9-81.5c12.9-15.5 29.6-28 49.2-35.7l157-61.7c8.2-3.2 17.5 .8 20.7 9s-.8 17.5-9 20.7l-157 61.7c-12.4 4.9-23.3 12.4-32.2 21.6l159.6 57.6c7.6 2.7 15.6 4.1 23.7 4.1s16.1-1.4 23.7-4.1L624.2 182.6c9.5-3.4 15.8-12.5 15.8-22.6s-6.3-19.1-15.8-22.6L343.7 36.1C336.1 33.4 328.1 32 320 32zM128 408c0 35.3 86 72 192 72s192-36.7 192-72L496.7 262.6 354.5 314c-11.1 4-22.8 6-34.5 6s-23.5-2-34.5-6L143.3 262.6 128 408z"/>
+                                                    </svg>
+                                                </span>
+                                            </div>
+                                            <div class="contents">
+                                                <div class="h4 mb-2">Formation de Base</div>
+                                                <p>
+                                                    <span class="text-gray-500">
+                                                        Idéal pour les nouveaux utilisateurs, notre formation de base vous familiarise avec les fonctionnalités essentielles d'Odoo et vous donne les compétences nécessaires pour démarrer avec confiance.
+                                                    </span>
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <div class="col col-12 col-md-6 mb-4">
+                                        <div class="iconbox text-align-default iconbox-shadow-hover border shadow-md h-100 iconbox-md position-relative flex-column align-items-center justify-content-center text-center bg-white transition-all py-4 px-3">
+                                            <div class="iconbox-icon-wrap">
+                                                <span class="iconbox-icon-container h-90px w-90px mb-3 rounded-circle fs-3 bg-dim-red">
+                                                    <span class="iconbox-icon-hover-bg w-100 h-100 position-absolute top-0 left-0 rounded-inherit transition-opacity opacity-0 bg-red-200"></span>
+                                                    <svg class="w-35" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Pro 6.3.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. -->
+                                                        <path d="M211 7.3C205 1 196-1.4 187.6 .8s-14.9 8.9-17.1 17.3L154.7 80.6l-62-17.5c-8.4-2.4-17.4 0-23.5 6.1s-8.5 15.1-6.1 23.5l17.5 62L18.1 170.6c-8.4 2.1-15 8.7-17.3 17.1S1 205 7.3 211l46.2 45L7.3 301C1 307-1.4 316 .8 324.4s8.9 14.9 17.3 17.1l62.5 15.8-17.5 62c-2.4 8.4 0 17.4 6.1 23.5s15.1 8.5 23.5 6.1l62-17.5 15.8 62.5c2.1 8.4 8.7 15 17.1 17.3s17.3-.2 23.4-6.4l45-46.2 45 46.2c6.1 6.2 15 8.7 23.4 6.4s14.9-8.9 17.1-17.3l15.8-62.5 62 17.5c8.4 2.4 17.4 0 23.5-6.1s8.5-15.1 6.1-23.5l-17.5-62 62.5-15.8c8.4-2.1 15-8.7 17.3-17.1s-.2-17.3-6.4-23.4l-46.2-45 46.2-45c6.2-6.1 8.7-15 6.4-23.4s-8.9-14.9-17.3-17.1l-62.5-15.8 17.5-62c2.4-8.4 0-17.4-6.1-23.5s-15.1-8.5-23.5-6.1l-62 17.5L341.4 18.1c-2.1-8.4-8.7-15-17.1-17.3S307 1 301 7.3L256 53.5 211 7.3z"/>
+                                                    </svg>
+
+                                                </span>
+                                            </div>
+                                            <div class="contents">
+                                                <div class="h4 mb-2">Formation Avancée</div>
+                                                <p>
+                                                    <span class="text-gray-500">
+                                                        Pour les utilisateurs expérimentés, notre formation avancée explore des fonctionnalités plus avancées d'Odoo et vous permet d'approfondir vos connaissances pour tirer le meilleur parti de votre système.
+                                                    </span>
+                                                </p>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="col col-12 col-md-6 mb-4">
+                                        <div class="iconbox text-align-default iconbox-shadow-hover border shadow-md h-100 iconbox-md position-relative flex-column align-items-center justify-content-center text-center bg-white transition-all py-4 px-3">
+                                            <div class="iconbox-icon-wrap">
+                                                <span class="iconbox-icon-container mb-3 rounded-circle fs-3 bg-dim-green">
+                                                    <span class="iconbox-icon-hover-bg w-100 h-100 position-absolute top-0 left-0 rounded-inherit transition-opacity opacity-0 bg-green-200"></span>
+                                                    <svg class="w-35" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Pro 6.3.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. -->
+                                                        <path d="M144 0a80 80 0 1 1 0 160A80 80 0 1 1 144 0zM512 0a80 80 0 1 1 0 160A80 80 0 1 1 512 0zM0 298.7C0 239.8 47.8 192 106.7 192h42.7c15.9 0 31 3.5 44.6 9.7c-1.3 7.2-1.9 14.7-1.9 22.3c0 38.2 16.8 72.5 43.3 96c-.2 0-.4 0-.7 0H21.3C9.6 320 0 310.4 0 298.7zM405.3 320c-.2 0-.4 0-.7 0c26.6-23.5 43.3-57.8 43.3-96c0-7.6-.7-15-1.9-22.3c13.6-6.3 28.7-9.7 44.6-9.7h42.7C592.2 192 640 239.8 640 298.7c0 11.8-9.6 21.3-21.3 21.3H405.3zM224 224a96 96 0 1 1 192 0 96 96 0 1 1 -192 0zM128 485.3C128 411.7 187.7 352 261.3 352H378.7C452.3 352 512 411.7 512 485.3c0 14.7-11.9 26.7-26.7 26.7H154.7c-14.7 0-26.7-11.9-26.7-26.7z"/>
+                                                    </svg>
+                                                </span>
+                                            </div>
+                                            <div class="contents">
+                                                <div class="h4 mb-2">Formation sur Mesure</div>
+                                                <p>
+                                                    <span class="text-gray-500">
+                                                        Nous proposons des programmes de formation personnalisés adaptés à vos besoins spécifiques et à ceux de votre entreprise, afin de garantir une expérience d'apprentissage optimale pour vous et votre équipe.
+                                                    </span>
+                                                </p>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="col col-12 col-md-6 mb-4">
+                                        <div class="iconbox text-align-default iconbox-shadow-hover border shadow-md h-100 iconbox-md position-relative flex-column align-items-center justify-content-center text-center bg-white transition-all py-4 px-3">
+                                            <div class="iconbox-icon-wrap">
+                                                <span class="iconbox-icon-container mb-3 rounded-circle fs-3 bg-dim-yellow">
+                                                    <span class="iconbox-icon-hover-bg w-100 h-100 position-absolute top-0 left-0 rounded-inherit transition-opacity opacity-0 bg-dim-yellow"></span>
+                                                    <svg class="w-35" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                                        <path d="M370.72 133.28C339.458 104.008 298.888 87.962 255.848 88c-77.458.068-144.328 53.178-162.791 126.85-1.344 5.363-6.122 9.15-11.651 9.15H24.103c-7.498 0-13.194-6.807-11.807-14.176C33.933 94.924 134.813 8 256 8c66.448 0 126.791 26.136 171.315 68.685L463.03 40.97C478.149 25.851 504 36.559 504 57.941V192c0 13.255-10.745 24-24 24H345.941c-21.382 0-32.09-25.851-16.971-40.971l41.75-41.749zM32 296h134.059c21.382 0 32.09 25.851 16.971 40.971l-41.75 41.75c31.262 29.273 71.835 45.319 114.876 45.28 77.418-.07 144.315-53.144 162.787-126.849 1.344-5.363 6.122-9.15 11.651-9.15h57.304c7.498 0 13.194 6.807 11.807 14.176C478.067 417.076 377.187 504 256 504c-66.448 0-126.791-26.136-171.315-68.685L48.97 471.03C33.851 486.149 8 475.441 8 454.059V320c0-13.255 10.745-24 24-24z"/>
+                                                    </svg>
+                                                </span>
+                                            </div>
+                                            <div class="contents">
+                                                <div class="h4 mb-2">Formation Continue</div>
+                                                <p>
+                                                    <span class="text-gray-500">
+                                                        Notre engagement envers votre succès ne s'arrête pas à la fin de la formation. Nous proposons des sessions de formation continue pour vous tenir informé des dernières mises à jour et fonctionnalités d'Odoo et vous aider à maintenir vos compétences à jour.
+                                                    </span>
+                                                </p>
+                                            </div>
+
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </section>
+
+                        <t t-call="theme_walto.call_out">
+                            <t t-set="message" t-valuef="Dominez Odoo avec notre formation complète pour en exploiter tout le potentiel."/>
+                        </t>
+
+                    </div>
+                </t>
+            </t>
+        </field>
+    </record>
+    <data noupdate="0">
+        <record id="formation_page" model="website.page">
+            <field name="url">/formation</field>
+            <field name="is_published">True</field>
+            <field name="view_id" ref="formation_view"/>
+            <field name="track">True</field>
+        </record>
+    </data>
+
+</odoo>

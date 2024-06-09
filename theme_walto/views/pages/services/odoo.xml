@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="odoo_view" model="ir.ui.view">
+        <field name="name">Odoo</field>
+        <field name="type">qweb</field>
+        <field name="key">theme_walto.odoo_view</field>
+        <field name="arch" type="xml">
+            <t name="Odoo" priority="29" t-name="theme_walto.odoo_view">
+                <t t-call="website.layout">
+                    <div id="wrap">
+                        <t t-call="theme_walto.page_title">
+                            <t t-set="page_title" t-valuef="Odoo"></t>
+                            <t t-set="page_description" t-valuef="Découvrez comment Odoo peut transformer votre entreprise!"/>
+                        </t>
+                        <section class="dt-section services pt-5 pt-lg-7">
+                            <div class="container">
+                                <div class="row justify-content-center">
+                                    <div class="col col-12 text-center mb-5 z-1" data-custom-animations="true"
+                                         data-ca-options='{"triggerHandler": "inview", "animationTarget": "all-childs", "duration": "1800", "delay": "180", "ease": "power4.out", "direction": "forward", "initValues": {"y" : 30, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 0} , "animations": {"y" : 0, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 1}}'>
+                                        <div class="ld-fancy-heading ld-fh-has-fill uppercase">
+                                            <h6 class="ld-fh-element rounded-pill py-2 px-3 mb-2 bg-dim-primary small text-uppercase fw-bold">Votre entreprise, boostée par Odoo</h6>
+                                        </div>
+                                        <div class="ld-fancy-heading dt-highlight-classic dt-highlight-grow-left">
+                                            <div class="h1 ld-fh-element mb-2 position-relative">Nos services
+
+                                                <mark class="dt-highlight">
+                                                    <span class="dt-highlight-txt">
+                                                        <b class="dt-text-primary">Odoo</b>
+                                                    </span>
+                                                    <span class="bottom-0 start-0 bg-dim-primary dt-highlight-inner"></span>
+                                                </mark>
+
+                                                <figure class="position-absolute title_shape d-none d-lg-block">
+                                                    <img width="100" src="/theme_walto/static/src/img/svg/corner_1.svg" alt="Walto - shape"/>
+                                                </figure>
+                                            </div>
+                                            <p class="lead text-muted">Nous offrons une gamme complète de services Odoo pour répondre à vos besoins spécifiques.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <t t-call="theme_walto.nos_services_odoo"/>
+                                </div>
+                            </div>
+                        </section>
+                        <div class="py-3 py-lg-6"/>
+                        <t t-call="theme_walto.pourquoi_choisir_odoo"/>
+                        <div class="py-3 py-lg-6"/>
+                        <t t-call="theme_walto.pourquoi_choisir_walto"/>
+                        <div class="py-3 py-lg-6"/>
+                        <t t-call="theme_walto.un_besoin_une_app"/>
+                        <t t-call="theme_walto.call_out">
+                            <t t-set="message" t-valuef="Vous voulez transformez votre entreprise avec Odoo?"/>
+                        </t>
+                    </div>
+                </t>
+            </t>
+        </field>
+    </record>
+    <data noupdate="0">
+        <record id="odoo_page" model="website.page">
+            <field name="url">/odoo</field>
+            <field name="is_published">True</field>
+            <field name="view_id" ref="odoo_view"/>
+            <field name="track">True</field>
+        </record>
+    </data>
+
+</odoo>

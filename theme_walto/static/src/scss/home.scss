@@ -1,0 +1,10 @@
+.walto_homepage {
+  overflow-x: hidden;
+
+  header#top:not(.o_header_affixed) {
+    > nav {
+      background-color: rgb(227, 240, 255) !important;
+      background-image: none !important;
+    }
+  }
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="website_hr_recruitment_index_custom" inherit_id="website_hr_recruitment.index">
+        <xpath expr="//span[hasclass('navbar-brand')]" position="attributes">
+            <attribute name="class" add="ld-gradient-heading gradient-primary-green h1" separator=" " remove="h5"/>
+        </xpath>
+    </template>
+    <template id="job_right_side_bar_custom" inherit_id="website_hr_recruitment.job_right_side_bar">
+        <xpath expr="//div[@id='jobs_grid_right']//img" position="attributes">
+            <attribute name="src">/theme_walto/static/src/img/svg/pages/job.svg</attribute>
+        </xpath>
+    </template>
+</odoo>

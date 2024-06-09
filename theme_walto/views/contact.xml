@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="contacus" inherit_id="website.contactus" name="Walto Contact">
+        <xpath expr="//div[@id='wrap']" position="replace">
+            <div id="wrap" class="oe_structure oe_empty">
+                <t t-call="theme_walto.page_title">
+                    <t t-set="page_title" t-valuef="Contactez-nous"></t>
+                    <t t-set="page_description" t-valuef="Vous avez des questions ? Nous sommes prêts à vous aider!"/>
+                </t>
+                <t t-set="no_footer_top" t-value="True"/>
+                <section class="s_text_block py-0 py-lg-5 o_colored_level " data-snippet="s_text_block">
+                    <div class="container s_allow_columns">
+                        <div class="row">
+                            <div class="col-lg-8 mt-4 mt-lg-0">
+                                <section class="s_website_form card p-4 p-lg-6 bg-white rounded-10 contact-form" data-vcss="001" data-snippet="s_website_form">
+                                    <div class="container">
+                                        <form id="contactus_form" action="/website/form/" method="post" enctype="multipart/form-data" class="o_mark_required" data-mark="*" data-model_name="mail.mail" data-success-mode="redirect" data-success-page="/contactus-thank-you" data-pre-fill="true">
+                                            <div class="s_website_form_rows row s_col_no_bgcolor">
+                                                <div class="mb-0 py-2 col-sm-6 mb-4 s_website_form_field s_website_form_custom s_website_form_required" data-type="char" data-name="Field">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="form-label col-12 s_website_form_label" for="contact1">
+                                                            <span class="s_website_form_label_content">Nom et Prénom</span>
+                                                            <span class="s_website_form_mark">*</span>
+                                                        </label>
+                                                        <div class="col-12">
+                                                            <input id="contact1" type="text" class="form-control s_website_form_input" name="name" required="" data-fill-with="name"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="mb-0 py-2 col-sm-6 mb-4 s_website_form_field s_website_form_custom" data-type="char" data-name="Field">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="form-label col-12 s_website_form_label" for="contact2">
+                                                            <span class="s_website_form_label_content">Numéro de téléphone</span>
+                                                        </label>
+                                                        <div class="col-12">
+                                                            <input id="contact2" type="tel" class="form-control s_website_form_input" name="phone" data-fill-with="phone"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="mb-0 py-2 col-sm-6 mb-4 s_website_form_field s_website_form_required" data-type="email" data-name="Field">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="form-label col-12 s_website_form_label" for="contact3">
+                                                            <span class="s_website_form_label_content">Email</span>
+                                                            <span class="s_website_form_mark">*</span>
+                                                        </label>
+                                                        <div class="col-12">
+                                                            <input id="contact3" type="email" class="form-control s_website_form_input" name="email_from" required="" data-fill-with="email"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="mb-0 py-2 col-sm-6 mb-4 s_website_form_field s_website_form_custom" data-type="char" data-name="Field">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="form-label col-12 s_website_form_label" for="contact4">
+                                                            <span class="s_website_form_label_content">Société</span>
+                                                        </label>
+                                                        <div class="col-12">
+                                                            <input id="contact4" type="text" class="form-control s_website_form_input" name="company" data-fill-with="commercial_company_name"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="mb-0 py-2 col-12 s_website_form_field s_website_form_required" data-type="char" data-name="Field">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="form-label col-12 s_website_form_label" for="contact5">
+                                                            <span class="s_website_form_label_content">Sujet</span>
+                                                            <span class="s_website_form_mark">*</span>
+                                                        </label>
+                                                        <div class="col-12">
+                                                            <input id="contact5" type="text" class="form-control s_website_form_input" name="subject" required=""/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="mb-0 py-2 col-12 s_website_form_field s_website_form_custom s_website_form_required" data-type="text" data-name="Field">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="form-label col-12 s_website_form_label" for="contact6">
+                                                            <span class="s_website_form_label_content">Question</span>
+                                                        </label>
+                                                        <div class="col-12">
+                                                            <textarea id="contact6" class="form-control s_website_form_input" name="description" required=""></textarea>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="mb-0 py-2 col-12 s_website_form_field s_website_form_dnone">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" for="contact7">
+                                                            <span class="s_website_form_label_content">Email To</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <input id="contact7" type="hidden" class="form-control s_website_form_input" name="email_to"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="mb-0 py-2 col-12 s_website_form_submit" data-name="Submit Button">
+                                                    <div class="w-100 s_website_form_label"/>
+                                                    <a href="#" role="button" class="btn btn-primary btn-lg s_website_form_send">Envoyer</a>
+                                                    <span id="s_website_form_result"></span>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </section>
+                            </div>
+                            <div class="col-lg-4 p-0 d-none d-lg-block">
+                                <figure class="w-100 h-100 position-relative">
+                                    <img class="w-70 img img-fluid bottom-0 position-absolute" src="/theme_walto/static/src/img/svg/pages/contact.svg" alt="Walto - Contact"/>
+                                </figure>
+                            </div>
+                        </div>
+                        <div class="row mt-8 align-items-stretch">
+                            <div class="col-12 col-lg mb-4">
+                                <div class="card h-100 align-items-center py-5 px-3 contact-card card-1">
+                                    <img width="60" class="mb-3" src="/theme_walto/static/src/img/svg/contact/phone.svg" alt="Walto - Appelez-nous"/>
+                                    <h6 class="my-2 text-body">Appelez-nous:</h6>
+                                    <a class="text-body" href="tel:+015982694756">+32473851416</a>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg mb-4">
+                                <div class="card h-100 align-items-center py-5 px-3  contact-card card-2">
+                                    <img width="60" class="mb-3" src="/theme_walto/static/src/img/svg/contact/email.svg" alt="Walto - Email"/>
+                                    <h6 class="my-2 text-body">Envoyez-nous un email</h6>
+                                    <a class="text-body" href="info@walto.be">info@walto.be</a>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg mb-4">
+                                <div class="card h-100 align-items-center py-5 px-3  contact-card card-3">
+                                    <img width="60" class="mb-3" src="/theme_walto/static/src/img/svg/contact/pin.svg" alt="Walto - Adresse"/>
+                                    <h6 class="my-2 text-body">Adresse:</h6>
+                                    <p class="text-body mb-0">Avenue du Printemps 31 , 1410 Waterloo Belgium</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </xpath>
+    </template>
+
+    <record id="website.contactus_thanks" model="website.page">
+        <field name="name">Thanks (Contact us)</field>
+        <field name="type">qweb</field>
+        <field name="url">/contactus-thank-you</field>
+        <field name="website_indexed" eval="False"/>
+        <field name="is_published">True</field>
+        <field name="key">website.contactus_thanks</field>
+        <field name="arch" type="xml">
+            <t name="Thanks (Contact us)" t-name="website.contactus_thanks">
+                <t t-call="website.layout">
+                    <div id="wrap" class="oe_structure oe_empty">
+                        <section class="s_text_block pt40 pb40 o_colored_level " data-snippet="s_text_block">
+                            <div class="container s_allow_columns">
+                                <div class="row">
+                                    <div class="col-12 col-lg-6 mx-auto text-center">
+                                        <img src="/theme_walto/static/src/img/svg/pages/contact_thanks.svg" class="zi-1" height="500"/>
+
+                                        <h1 class="display-3 fw-500 mt-5">Merci de nous contacter</h1>
+                                        <span>Votre message a été envoyé
+                                            <b>avec succès</b>
+                                        </span>
+                                        <p class="text-center">Nous vous répondrons dans les plus brefs délais.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                    <input t-if='website.plausible_shared_key' type='hidden' class='js_plausible_push' data-event-name='Lead Generation' data-event-params='{"CTA": "Contact Us"}'/>
+                </t>
+            </t>
+        </field>
+    </record>
+
+</odoo>

@@ -1,0 +1,598 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="all_apps_view" model="ir.ui.view">
+        <field name="name">Toutes les apps</field>
+        <field name="type">qweb</field>
+        <field name="key">theme_walto.all_apps_view</field>
+        <field name="arch" type="xml">
+            <t name="Toutes les apps" priority="29" t-name="theme_walto.all_apps_view">
+                <t t-call="website.layout">
+                    <div id="wrap">
+                        <section>
+                            <div class="container pt-7">
+                                <div class="row text-center">
+                                    <h3 class="display-3 fw-600 mb-4">Un <span class="dt_text_underline">besoin</span>, une <span class="dt_text_underline">app</span>.
+                                    </h3>
+                                </div>
+                            </div>
+                            <div class="container mt-5">
+                                <h2 class="fs-3 mb-5">Site internet</h2>
+                                <div class="row g-4">
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/website.svg" alt="Odoo Site Web icon"/>
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Site Web</h5>
+                                                <small class="text-muted">Créateur de site internet pour entreprises</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/website_sale.svg" alt="Odoo eCommerce icon"/>
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">eCommerce</h5>
+                                                <small class="text-muted">Vendez vos produits en ligne</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/website_blog.svg" alt="Odoo Blog icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Blog</h5>
+                                                <small class="text-muted">Publiez des articles de blog, annonces et nouvelles</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/website_forum.svg" alt="Odoo Forum icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Forum</h5>
+                                                <small class="text-muted">Gérez un forum avec des FAQ et des Q&amp;R</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/website_slides.svg" alt="Odoo eLearning icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">eLearning</h5>
+                                                <small class="text-muted">Gérez et publiez des cours</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/im_livechat.svg" alt="Odoo Live Chat icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Live Chat</h5>
+                                                <small class="text-muted">Discutez avec les visiteurs de votre site internet</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h2 class="fs-3 mt-6 mb-5">Ventes</h2>
+                                <div class="row g-4 ">
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/crm.svg" alt="Odoo CRM icon"/>
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">CRM</h5>
+                                                <small class="text-muted">Suivez des pistes et saisissez des opportunités</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/sale.svg" alt="Odoo Ventes icon"/>
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Ventes</h5>
+                                                <small class="text-muted">Du devis à la facture</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/point_of_sale.svg" alt="Odoo Point de Vente icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Point de Vente</h5>
+                                                <small class="text-muted">Interface PDV pour magasins et restaurants</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/sale_subscription.svg" alt="Odoo Abonnements icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Abonnements</h5>
+                                                <small class="text-muted">Factures récurrentes et renouvellements</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/sale_renting.svg" alt="Odoo Location icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Location</h5>
+                                                <small class="text-muted">Gérez des contrats, des livraisons et des retours</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h2 class="fs-3 mt-6 mb-5">Finance</h2>
+                                <div class="row g-4 ">
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/account_accountant.svg" alt="Odoo Comptabilité icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Comptabilité</h5>
+                                                <small class="text-muted">Gérez la comptabilité financière et analytique</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/account.svg" alt="Odoo Facturation icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Facturation</h5>
+                                                <small class="text-muted">Factures &amp; Paiements</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/hr_expense.svg" alt="Odoo Notes de frais icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Notes de frais</h5>
+                                                <small class="text-muted">Gérez les dépenses de vos employés</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/documents.svg" alt="Odoo Documents icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Documents</h5>
+                                                <small class="text-muted">Gestion des documents</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/spreadsheet_dashboard.svg" alt="Odoo Spreadsheet dashboard icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Feuilles de calcul</h5>
+                                                <small class="text-muted">Documents sous forme de feuille de calcul</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/sign.svg" alt="Odoo Signature icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Signature</h5>
+                                                <small class="text-muted">Signez des documents en ligne</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h2 class="fs-3 mt-6 mb-5">Inventaire &amp; Fabrication</h2>
+                                <div class="row g-4 ">
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/stock.svg" alt="Odoo Inventaire icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Inventaire</h5>
+                                                <small class="text-muted">Gérez votre stock et vos activités logistiques</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/mrp.svg" alt="Odoo Fabrication icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Fabrication</h5>
+                                                <small class="text-muted">Ordres de fabrication &amp; nomenclatures</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/mrp_plm.svg" alt="Odoo PLM icon"/>
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">PLM</h5>
+                                                <small class="text-muted">Gestion du cycle de vie d'un produit</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/purchase.svg" alt="Odoo Achats icon"/>
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Achats</h5>
+                                                <small class="text-muted">Bons de commande, appels d'offres et contrats</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/mrp_maintenance.svg" alt="Odoo Maintenance d'MRP icon"/>
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Maintenance</h5>
+                                                <small class="text-muted">Assurez le suivi de l'équipement et gérez les demandes</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/quality_control.svg" alt="Odoo Qualité icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Qualité</h5>
+                                                <small class="text-muted">Contrôlez la qualité de vos produits</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h2 class="fs-3 mt-6 mb-5">Ressources humaines</h2>
+                                <div class="row g-4 ">
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/hr.svg" alt="Odoo Employés icon"/>
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Employés</h5>
+                                                <small class="text-muted">Centralisez les informations de vos employés</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/hr_recruitment.svg" alt="Odoo Recrutement icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Recrutement</h5>
+                                                <small class="text-muted">Contrôlez votre pipeline de recrutement</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/hr_holidays.svg" alt="Odoo Congés icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Congés</h5>
+                                                <small class="text-muted">Allouez des jours de congé légaux et suivez les demandes de congé</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/hr_appraisal.svg" alt="Odoo Évaluations icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Évaluations</h5>
+                                                <small class="text-muted">Évaluez vos employés</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/hr_referral.svg" alt="Odoo Recommandation des employés icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Referral</h5>
+                                                <small class="text-muted">Partagez des offres d'emploi et recommandez des amis</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/fleet.svg" alt="Odoo Parc automobile icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Parc automobile</h5>
+                                                <small class="text-muted">Gérez votre parc automobile et surveillez les coûts des véhicules</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h2 class="fs-3 mt-6 mb-5">Marketing</h2>
+                                <div class="row g-4 ">
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/marketing_automation.svg" alt="Odoo Automatisation Marketing icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Automatisation Marketing</h5>
+                                                <small class="text-muted">Concevez des campagnes emailing automatisées</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/mass_mailing.svg" alt="Odoo Email Marketing icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Email Marketing</h5>
+                                                <small class="text-muted">Créez, envoyez et suivez vos e-mails</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/mass_mailing_sms.svg" alt="Odoo Marketing par SMS icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Marketing par SMS</h5>
+                                                <small class="text-muted">Créez, envoyez et suivez vos SMS</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/social.svg" alt="Odoo Social Marketing icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Social Marketing</h5>
+                                                <small class="text-muted">Gérez vos réseaux sociaux et les visiteurs de votre site internet</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/event.svg" alt="Odoo Organisation d'événements  icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Events</h5>
+                                                <small class="text-muted">Publiez des événements, vendez des billets</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/survey.svg" alt="Odoo Sondage icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Sondage</h5>
+                                                <small class="text-muted">Envoyez vos enquêtes ou partagez-les en direct</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h2 class="fs-3 mt-6 mb-5">Services</h2>
+                                <div class="row g-4 ">
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/project.svg" alt="Odoo Project icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Project</h5>
+                                                <small class="text-muted">Organisez et planifiez vos projets</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/hr_timesheet.svg" alt="Odoo Feuille de temps icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Feuille de temps</h5>
+                                                <small class="text-muted">Suivez le temps que vos employés consacrent à leurs tâches</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/industry_fsm.svg" alt="Odoo Services sur Site icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Services sur Site</h5>
+                                                <small class="text-muted">Programmez et suivez les opérations sur place, le temps et le matériel</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/helpdesk.svg" alt="Odoo Assistance icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Assistance</h5>
+                                                <small class="text-muted">Suivez, établissez des priorités et résolvez les problèmes des clients.</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/planning.svg" alt="Odoo Planification icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Planification</h5>
+                                                <small class="text-muted">Gérez l'emploi du temps de vos employés</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/appointment.svg" alt="Odoo Rendez-vous icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Rendez-vous</h5>
+                                                <small class="text-muted">Autorisez les gens à planifier des réunions dans votre agenda</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h2 class="fs-3 mt-6 mb-5">Productivité</h2>
+                                <div class="row g-4 ">
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/mail.svg" alt="Odoo Discussion icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Discussion</h5>
+                                                <small class="text-muted">Chat, passerelle de messagerie et canaux privés</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/approvals.svg" alt="Odoo Validations icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Validations</h5>
+                                                <small class="text-muted">Créer et valider des demandes d'approbation</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/iot.svg" alt="Odoo Internet des Objets icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Internet des Objets</h5>
+                                                <small class="text-muted">Des modèles de base et des outils d'aide pour l'IdO</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/voip.svg" alt="Odoo VOIP icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">VOIP</h5>
+                                                <small class="text-muted">Effectuez et recevez des appels téléphoniques</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/knowledge.svg" alt="Odoo Connaissances icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Connaissances</h5>
+                                                <small class="text-muted">Gérez votre catalogue de connaissances</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h2 class="fs-3 mt-6 mb-5">Personnalisation</h2>
+                                <div class="row g-4 ">
+
+                                    <div class="col-lg-6 col-xl-4">
+                                        <div class="dt_app_horizontal border d-flex position-relative">
+                                            <img width="60" height="60" class=" p-2 m-3" src="/theme_walto/static/src/img/svg/icons/web_studio.svg" alt="Odoo Studio icon"/>
+
+                                            <div class="my-4 me-4 lh-sm">
+                                                <h5 class="mb-0">Studio</h5>
+                                                <small class="text-muted">Créez et personnalisez vos applications Odoo</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+
+                        <t t-call="theme_walto.call_out">
+                            <t t-set="message" t-valuef="Votre projet mérite le meilleur. Choisissez Walto pour le concrétiser avec excellence!"/>
+                        </t>
+
+
+                    </div>
+                </t>
+            </t>
+        </field>
+    </record>
+    <data noupdate="0">
+        <record id="all_apps_page" model="website.page">
+            <field name="url">/all-apps</field>
+            <field name="is_published">True</field>
+            <field name="view_id" ref="all_apps_view"/>
+            <field name="track">True</field>
+        </record>
+    </data>
+
+</odoo>

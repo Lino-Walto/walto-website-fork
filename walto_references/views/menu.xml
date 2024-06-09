@@ -1,0 +1,5 @@
+<odoo>
+    <data>
+        <menuitem id="menu_ref" parent="website.menu_website_global_configuration" name="References Walto" action="walto_references.action_website_reference"/>
+    </data>
+</odoo>

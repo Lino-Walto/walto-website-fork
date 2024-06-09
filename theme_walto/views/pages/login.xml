@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="login_layout_inherit" inherit_id="web.login_layout" priority="200">
+        <xpath expr="t" position="replace">
+            <t t-call="website.layout">
+                <t t-set="no_header" t-value="True"/>
+                <t t-set="no_footer" t-value="True"/>
+                <section class="h-100 bg-primary-light bg-waves">
+                    <div class="position-relative h-100">
+                        <div class="dt-particles-bg-wrap w-100 h-100 position-absolute top-0 start-0 pointer-events-none">
+                            <div class="ld-particles-container dt-particles-as-bg w-100 h-100 position-absolute top-0 start-0">
+                                <div class="ld-particles-inner w-100 h-100 position-absolute top-0 start-0" id="dt-features-particle" data-particles="true"
+                                     data-particles-options='{"particles": {"number": {"value" : 5} , "color": {"value" : ["#fdc14c", "#fd5c4c", "#48bb0f", "#fda44c"]} , "shape": {"type" : ["circle", "edge", "triangle", "polygon"]} , "opacity": {"random": true} , "size": {"value" : 5} , "move": {"out_mode": "out"}} , "interactivity" : [], "retina_detect": true}'
+                                ></div>
+                            </div>
+                        </div>
+                        <div class="container h-100">
+                            <div class="row h-100 align-items-center justify-content-between" style="height: 100% !important;">
+
+                                <div class="col-md-6 col-lg-5 mx-auto align-self-center position-relative">
+
+                                    <!-- <div class="py-5 mx-auto text-center">
+                                         <span t-field="website.logo" t-options="{'widget': 'image', 'width': 200, 'height': 40}" role="img"
+                                               t-att-aria-label="'Logo of %s' % website.name" t-att-title="website.name"/>
+                                     </div>-->
+                                    <div class="bg-white rounded card login-card">
+                                        <div class="text-center mb-5">
+                                            <span t-field="website.logo" class="logo-login" t-options="{'widget': 'image', 'width': 200, 'height': 40}" role="img"
+                                                  t-att-aria-label="'Logo of %s' % website.name" t-att-title="website.name"/>
+                                        </div>
+                                        <div class="oe_website_login_container text-start" t-raw="0"/>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+
+            </t>
+        </xpath>
+
+
+    </template>
+
+
+</odoo>

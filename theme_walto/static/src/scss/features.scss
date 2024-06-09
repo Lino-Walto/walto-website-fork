@@ -1,0 +1,59 @@
+/* ***** Features ***** */
+
+.features {
+
+  .icon_shape {
+    right: -11%;
+    top: -40px;
+  }
+
+  .dt-iconbox-scale:hover {
+    transform: scale(1.1);
+    background-color: #fff;
+    box-shadow: 0px 20px 70px 0px rgba(0, 0, 0, 0.10);
+  }
+
+  .iconbox-side .iconbox-icon-wrap {
+    margin-inline-end: 24px;
+  }
+
+  .dt-iconbox-scale:hover .iconbox-heading-arrow-onhover h3 svg {
+    opacity: 1;
+    transform: translateX(0.5em);
+  }
+
+  .iconbox h3 {
+    margin: 0 0 20px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .features {
+    padding: 100px 20px;
+
+    .dt-iconbox-scale {
+      margin: 0 0 20px 0;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .features {
+    padding: 40px 0;
+
+    .dt-iconbox-scale {
+      margin: 0 0 20px;
+    }
+  }
+}
+
+.dt-highlight-inner.dt-highlight-type1 {
+  height: .375em;
+  bottom: .15em;
+}
+
+.module-shape-section-right {
+  right: -100px;
+  --float-animate-to: 16%;
+  --float-animation-ease: ease;
+}

@@ -1,0 +1,42 @@
+/* ***** services ***** */
+
+
+  .iconbox {
+    .iconbox-icon-container {
+      width: 90px;
+      height: 90px;
+    }
+  }
+
+  .module-purple .iconbox-icon-container {
+    box-shadow: 0 10px 50px 0 rgba(139, 52, 245, 0.25);
+  }
+
+  .module-blue .iconbox-icon-container {
+    box-shadow: 0 10px 50px 0 rgba(96, 120, 255, 0.28);
+  }
+
+  .module-sky .iconbox-icon-container {
+    box-shadow: 0 10px 50px 0 rgba(13, 135, 231, 0.24);
+  }
+
+  .module-yellow .iconbox-icon-container {
+    box-shadow: 0 10px 50px 0 rgba(232, 178, 104, 0.24);
+  }
+
+  .module-red .iconbox-icon-container {
+    box-shadow: 0 10px 50px 0 rgba(242, 120, 96, 0.23);
+  }
+
+  .module-green .iconbox-icon-container {
+    box-shadow: 0 10px 50px 0 rgba(64, 202, 117, 0.25);
+  }
+
+  .iconbox-shadow-hover:hover {
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.07);
+    border: 1px solid #eee;
+  }
+
+  .iconbox:hover .iconbox-icon-hover-bg {
+    opacity: 1;
+  }

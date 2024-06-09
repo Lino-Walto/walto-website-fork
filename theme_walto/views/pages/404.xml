@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <template id="custom_404" name="Custom Page 404" inherit_id="http_routing.404">
+        <xpath expr="//div[@id='wrap']" position="replace">
+            <div id="wrap" class="h-100">
+                <t t-raw="0"/>
+                <t t-set="no_header" t-value="True"/>
+                <t t-set="no_footer" t-value="True"/>
+                <div class="container h-100">
+                    <div class="row h-100 align-items-center justify-content-center">
+                        <div class="col-md-9 col-lg-7 col-xl-6 col-xxl-5">
+                            <div class="py-3">
+                                <img src="/theme_walto/static/src/img/svg/404.svg" alt="Waltoo - 404"/>
+                            </div>
+                            <div class="block-text text-center mt-4">
+                                <h3>Oops! Nous n'avons pas pu trouver la page que vous recherchez !</h3>
+                                <p class="text-muted">Peut-être étiez-vous à la recherche d'une de ces pages populaires ?</p>
+                                <a href="/" class="btn  rounded-pill py-2 px-3 mb-0 bg-dim-primary  text-uppercase fw-600">
+                                    <span class="btn-txt">Retour vers Accueil</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </xpath>
+    </template>
+
+
+</odoo>

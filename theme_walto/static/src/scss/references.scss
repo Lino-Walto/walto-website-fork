@@ -1,0 +1,61 @@
+/* ***** references-section ***** */
+
+.references-section {
+  .background-overlay {
+    background-size: 150% auto;
+  }
+
+  .dt-shape svg {
+    width: calc(200% + 1.3px);
+    height: 15px;
+  }
+
+}
+
+@media (max-width: 1199px) {
+  .references-section {
+    padding: 60px 14px;
+
+    .background-overlay {
+      background-size: 240vw auto;
+    }
+
+    .dt-shape svg {
+      width: calc(300% + 1.3px);
+      height: 12px;
+    }
+
+  }
+}
+
+@media (max-width: 767px) {
+  .references-section {
+    padding: 40px 6px 60px 6px;
+
+    .background-overlay {
+      background-position: -130px 570px;
+      background-size: 1000px auto;
+    }
+
+    .dt-shape svg {
+      width: calc(300% + 1.3px);
+      height: 6px;
+    }
+
+
+    .ld-fancy-heading h2 {
+      font-size: 32px;
+    }
+
+  }
+}
+
+.references {
+  .swiper-slide {
+    height: 120px !important;
+  }
+
+  img {
+    max-height: 115px;
+  }
+}

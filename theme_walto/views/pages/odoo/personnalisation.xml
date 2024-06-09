@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="personnalisation_view" model="ir.ui.view">
+        <field name="name">Personnalisation</field>
+        <field name="type">qweb</field>
+        <field name="key">theme_walto.personnalisation_view</field>
+        <field name="arch" type="xml">
+            <t name="Personnalisation" priority="29" t-name="theme_walto.personnalisation_view">
+                <t t-call="website.layout">
+                    <div id="wrap">
+                        <t t-call="theme_walto.page_title">
+                            <t t-set="page_title" t-valuef="Personnalisation"></t>
+                            <t t-set="page_description" t-valuef="We are here to answer any question you may have."/>
+                        </t>
+                    </div>
+                </t>
+            </t>
+        </field>
+    </record>
+    <data noupdate="0">
+        <record id="personnalisation_page" model="website.page">
+            <field name="url">/personnalisation</field>
+            <field name="is_published">True</field>
+            <field name="view_id" ref="personnalisation_view"/>
+            <field name="track">True</field>
+        </record>
+    </data>
+
+</odoo>

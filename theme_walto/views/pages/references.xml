@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <template id="client">
+        <div class="d-flex justify-content-between bg-white p-2 rounded border">
+            <div class="col-auto me-3">
+                <img width="120" t-att-alt="reference.name" t-att-src="image_data_uri(reference.logo) if reference.logo else '/web/static/img/placeholder.png'"/>
+            </div>
+            <div class="col">
+                <h2 class="h4 text-black fw-600">
+                    <t t-esc="reference.name"/>
+                </h2>
+                <ul class="list-inline">
+                    <li t-if="reference.address" class="list-inline-item me-4 mb-0">
+                        <i class="fa-lg text-primary me-1 fa fa-map-marker"></i>
+                        <a class="text-muted" href="#!">
+                            <t t-esc="reference.address"/>
+                        </a>
+                    </li>
+                    <li t-if="reference.website" class="list-inline-item me-4">
+                        <i class="fa-lg text-primary me-1 fa fa-globe"></i>
+                        <a class="text-muted" t-att-href="reference.website">
+                            <t t-esc="reference.website"/>
+                        </a>
+                    </li>
+                    <li t-if="reference.activity" class="list-inline-item">
+                        <i class="fa-lg text-primary me-1 fa fa-briefcase"></i>
+                        <a class="text-muted" href="#!">
+                            <t t-esc="reference.get_activity_name(reference.activity)"/>
+                        </a>
+                    </li>
+                </ul>
+                <p t-if="reference.description">
+                    <t t-raw="reference.description"/>
+                </p>
+            </div>
+        </div>
+    </template>
+    <template id="references_index" name="Nos References">
+        <t t-call="website.layout">
+            <div id="wrap">
+                <t t-call="theme_walto.page_title">
+                    <t t-set="page_title" t-valuef="Références"/>
+                    <t t-set="page_description" t-valuef="Découvrez les entreprises qui ont choisi Walto pour leur réussite."/>
+                </t>
+
+                <section class="pt-5 pb-7">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-12 col-lg-3">
+                                <h2 class="h5 text-black fw-600 text-uppercase mb-4">Categories</h2>
+                                <ul class="list-unstyled">
+                                    <li class="my-4">
+                                        <a class="d-flex justify-content-between text-muted" href="/references">
+                                            Tous
+                                        </a>
+                                    </li>
+                                    <t t-foreach="categories" t-as="category">
+                                        <li class="my-4">
+                                            <a class="d-flex justify-content-between text-muted" t-attf-href="/references/{{category[0]}}">
+                                                <t t-esc="category[1]"/>
+                                            </a>
+                                        </li>
+                                    </t>
+                                </ul>
+                            </div>
+                            <div class="col-12 col-lg-9">
+                                <t t-foreach="references" t-as="reference">
+                                    <div t-if="reference_index !=0" class="my-5"/>
+                                    <t t-call="theme_walto.client"/>
+                                </t>
+                                <t t-if="not references">
+                                    <h1>Nous n'avons pas des référénces dans cette catégorie</h1>
+                                </t>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </t>
+    </template>
+
+</odoo>

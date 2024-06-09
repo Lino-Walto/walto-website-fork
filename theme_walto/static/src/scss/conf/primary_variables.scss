@@ -1,0 +1,98 @@
+//------------------------------------------------------------------------------
+// Fonts
+//------------------------------------------------------------------------------
+
+
+$o-theme-font-configs: (
+        'Be Vietnam Pro': (
+                'family': ('Be Vietnam Pro', script),
+                'url': 'Be+Vietnam+Pro:400,500,700',
+        ),
+        'Nunito': (
+                'family': ('Nunito', sans-serif),
+                'url': 'Nunito:400,600,700',
+        ),
+);
+//------------------------------------------------------------------------------
+// Website customizations
+//------------------------------------------------------------------------------
+
+$o-website-values-palettes: (
+        (
+          // Colors
+                'color-palettes-name': 'custom-theme',
+          // Header
+                'logo-height': (30 / 16) * 1rem,
+                'fixed-logo-height': (20 / 16) * 1rem,
+          // Fonts
+                'font': 'Be Vietnam Pro',
+                'headings-font': 'Be Vietnam Pro',
+                'navbar-font': 'Be Vietnam Pro',
+                'buttons-font': 'Be Vietnam Pro',
+                'btn-primary-outline': false,
+                'btn-secondary-outline': true,
+          // Links
+                'link-underline': 'never',
+          // Buttons
+                'btn-padding-y': .45rem,
+                'btn-padding-x': 1.35rem,
+                'btn-padding-y-sm': .3rem,
+                'btn-padding-x-sm': .9rem,
+                'btn-padding-y-lg': .6rem,
+                'btn-padding-x-lg': 1.8rem,
+                'btn-border-radius': 10rem,
+                'btn-border-radius-sm': 10rem,
+                'btn-border-radius-lg': 10rem,
+                'header-template': 'default',
+                'footer-template': 'minimalist',
+                'header-font-size': 1.125rem,
+        ),
+);
+
+
+$o-color-palettes: map-merge($o-color-palettes,
+        (
+                'custom-theme': (
+                        'o-color-1': #0d6efd,
+                  //'o-color-1': #6D73C1,
+                        'o-color-2': #54595F,
+                        'o-color-3': #ECF0F1,
+                        'o-color-4': #FFFFFF,
+                        'o-color-5': #212529,
+                        'menu': 1,
+                        'footer': 1,
+                        'copyright': 5,
+                ),
+        )
+);
+
+$o-selected-color-palettes-names: append($o-selected-color-palettes-names, 'custom-theme');
+
+
+// Headings
+
+//$headings-line-height: 1.1 !default;
+$headings-font-weight: 700 !default;
+$link-hover-decoration: none;
+
+
+$o-theme-h1-font-size-multiplier: (62 / 16);
+$o-theme-h2-font-size-multiplier: (48 / 16);
+$o-theme-h3-font-size-multiplier: (32 / 16);
+$o-theme-h4-font-size-multiplier: (24 / 16);
+$o-theme-h5-font-size-multiplier: (20 / 16);
+$o-theme-h6-font-size-multiplier: 1.1;
+$spacer: 1rem;
+$spacers: (
+        0: 0,
+        1: ($spacer * .375),
+        2: ($spacer * .75),
+        3: $spacer,
+        4: ($spacer * 1.5),
+        5: ($spacer * 3),
+        6: ($spacer * 4),
+        7: ($spacer * 5),
+        8: ($spacer * 6),
+        9: ($spacer * 7),
+        10: ($spacer * 8),
+);

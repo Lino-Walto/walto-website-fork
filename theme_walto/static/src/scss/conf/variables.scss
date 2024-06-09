@@ -1,0 +1,68 @@
+$accent-color: map-get($o-color-palette, 'o-color-1');
+$secondary-color: map-get($o-color-palette, 'o-color-2');
+$dim-mix: #fff;
+$accent-100: mix($accent-color, $dim-mix, 11%);
+$accent-200: mix($accent-color, $dim-mix, 20%);
+$accent-300: mix($accent-color, $dim-mix, 30%);
+$accent-400: mix($accent-color, $dim-mix, 40%);
+$accent-500: mix($accent-color, $dim-mix, 60%);
+$accent-light: $accent-300;
+$accent-dark: darken($accent-color, 10%);
+$accent-dim: lighten($accent-color, 5%);
+
+$dt_red: #f50768;
+$dt_yellow: #e8af08;
+$dt_green: #5AC394;
+$dt_purple: #7262D6;
+$dt_purple_1: mix($accent-color, $dim-mix, 35%);
+$dt_pink: #CC017E;
+$dt_sky: #007fff;
+$dt_cyan: #8fe8f2;
+$dt_blue: #0077b6;
+$dt_orange: #fb8500;
+$dt_dark_orange: #386641;
+
+
+$dim-btns: "primary" $accent-color mix($accent-color, $dim-mix, 20%),
+"secondary" $secondary-color mix($secondary-color, $dim-mix, 20%),
+"red" $dt_red mix($dt_red, $dim-mix, 20%),
+"yellow" $dt_yellow mix($dt_yellow, $dim-mix, 20%),
+"green" $dt_green mix($dt_green, $dim-mix, 20%),
+"purple" $dt_purple mix($dt_purple, $dim-mix, 20%),
+"purple_1" $dt_purple_1 mix($dt_purple_1, $dim-mix, 20%),
+"pink" $dt_pink mix($dt_pink, $dim-mix, 20%),
+"sky" $dt_sky mix($dt_sky, $dim-mix, 20%),
+"cyan" darken($dt_cyan, 40%) $dt_cyan,
+"blue" $dt_blue mix($dt_blue, $dim-mix, 20%),
+"orange" $dt_orange mix($dt_orange, $dim-mix, 20%),
+"dark-orange" $dt_dark_orange mix($dt_dark_orange, $dim-mix, 20%)
+;
+
+
+// Go To
+// =========================================================
+
+// Colors
+$go-to-color: lighten($accent-color, 10%) !default;
+$go-to-hover-color: $accent-color !default;
+
+// Borders
+$go-to-border-radius: 100% !default;
+
+// Type
+$go-to-font-size: 1rem !default;
+
+// Width & Heights
+$go-to-width: $font-size-base * 3.875 !default;
+$go-to-height: $go-to-width !default;
+
+// Z-Index
+$go-to-z-index: 9999 !default;
+
+// Opacity
+$go-to-opacity: .5 !default;
+$go-to-opacity-on-hover: 1 !default;
+
+// Transitions
+$go-to-transition: .3s ease-out !default;
+

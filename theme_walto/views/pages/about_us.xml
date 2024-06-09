@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="about_us_view" model="ir.ui.view">
+        <field name="name">A propos Walto</field>
+        <field name="type">qweb</field>
+        <field name="key">theme_walto.about_us_view</field>
+        <field name="arch" type="xml">
+            <t name="A propos" priority="29" t-name="theme_walto.about_us_view">
+                <t t-call="website.layout">
+
+                    <div class="position-relative" id="wrap">
+                        <t t-call="theme_walto.page_title">
+                            <t t-set="page_title" t-valuef="À Propos"></t>
+                            <t t-set="page_description" t-valuef="Notre histoire, notre passion et notre engagement chez Walto"></t>
+                        </t>
+
+                        <section class="dt-section about py-5 py-lg-7" id="about">
+                            <div class="container">
+                                <div class="row align-items-center">
+                                    <div class="col col-12 col-lg-6 col-xl-5" data-custom-animations="true"
+                                         data-ca-options='{"triggerHandler": "inview", "animationTarget": "all-childs", "duration": "1800", "delay": "180", "ease": "power4.out", "direction": "forward", "initValues": {"x" : 35, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 0} , "animations": {"x" : 0, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 1}}'>
+
+                                        <div class="ld-fancy-heading position-relative">
+                                            <div class="ld-fh-element mb-3 dt-highlight-underline dt-highlight-grow-left dt-highlight-reset-onhover text-decoration-default h2" data-inview="true"
+                                                 data-transition-delay="true" data-delay-options='{"elements": ".dt-highlight-inner", "delayType": "transition"}'>
+                                                Notre
+                                                <mark class="dt-highlight">
+                                                    <span class="dt-highlight-txt">Histoire</span>
+                                                    <span class="dt-highlight-inner dt-highlight-type1 bg-blue-200 start-0"></span>
+                                                </mark>
+                                            </div>
+                                        </div>
+
+                                        <div class="ld-fancy-heading">
+                                            <p class="ld-fh-element mb-2 lead text-justify">
+                                                <strong>Chez Walto,</strong>
+                                                notre passion pour l'innovation et la transformation des entreprises est au cœur de tout ce que nous faisons. Fondée en 2014, notre entreprise est née de la simple idée que les entreprises de toutes tailles méritent des solutions informatiques puissantes et adaptées à leurs besoins uniques.
+                                            </p>
+                                            <p class="ld-fh-element mt-4 mb-2 lead text-justify">
+                                                Composée d'une équipe d'experts techniques et fonctionnels spécialisés dans Odoo, nous mettons notre expertise combinée au service de nos clients pour les aider à réussir dans un environnement de plus en plus concurrentiel.
+                                            </p>
+                                        </div>
+                                        <a href="/contactus" class="mt-4 btn btn-solid rounded-pill border-none btn-hover-swp py-3 px-4  bg-slate-100 hover:text-white hover:bg-primary">
+                                            <span class="btn-txt" data-text="Contactez nous">Contactez nous</span>
+                                            <span class="btn-icon ms-2">
+                                                <i class="fa fa-arrow-right"></i>
+                                            </span>
+                                            <span class="btn-icon ms-2">
+                                                <i class="fa fa-arrow-right"></i>
+                                            </span>
+                                        </a>
+                                    </div>
+                                    <div class="col col-12 col-lg-6 offset-xl-1 d-none d-lg-block">
+                                        <div class="dt-imggrp-container position-relative mb-3 transition-all">
+                                            <div class="dt-imggrp-single d-flex position-relative">
+                                                <div class="dt-imggrp-img-container w-100 position-relative d-inline-flex align-items-center justify-content-start">
+                                                    <figure class="w-100">
+                                                        <img class="rounded-3 w-100" src="/theme_walto/static/src/img/svg/pages/about.svg" alt="Walto -  Votre partenaire digitalisation"/>
+                                                    </figure>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="py-5 mt-0 py-lg-7 mt-lg-6">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col col-12 text-center mb-5 z-1" data-custom-animations="true"
+                                         data-ca-options='{"triggerHandler": "inview", "animationTarget": "all-childs", "duration": "1800", "delay": "180", "ease": "power4.out", "direction": "forward", "initValues": {"y" : 30, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 0} , "animations": {"y" : 0, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 1}}'>
+                                        <div class="ld-fancy-heading dt-highlight-classic dt-highlight-grow-left">
+                                            <div class="h1 ld-fh-element mb-2 position-relative">Nos
+                                                <mark class="dt-highlight">
+                                                    <span class="dt-highlight-txt">
+                                                        <b class="dt-text-purple">Valeurs</b>
+                                                    </span>
+                                                    <span class="bottom-0 start-0 bg-dim-purple dt-highlight-inner"></span>
+                                                </mark>
+
+                                                <figure class="position-absolute title_shape d-none d-lg-block">
+                                                    <img width="100" src="/theme_walto/static/src/img/svg/corner_1.svg" alt="Walto - shape"/>
+                                                </figure>
+                                            </div>
+                                            <p class="lead text-muted">Ce qui nous motive et oriente nos actions chaque jour.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row align-items-stretch">
+                                    <div class="col col-12 col-md-6 col-lg-4 mb-4">
+                                        <div class="iconbox text-align-default border shadow-md h-100 iconbox-shadow-hover iconbox-md position-relative flex-column align-items-center justify-content-center text-center bg-white transition-all py-4 px-3">
+                                            <div class="iconbox-icon-wrap">
+                                                <span class="iconbox-icon-container mb-3 rounded-circle fs-3 bg-dim-purple">
+                                                    <span class="iconbox-icon-hover-bg w-100 h-100 position-absolute top-0 left-0 rounded-inherit transition-opacity opacity-0 bg-purple-200"></span>
+                                                    <svg class="w-35" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                                        <path d="M466.5 83.7l-192-80a48.15 48.15 0 0 0-36.9 0l-192 80C27.7 91.1 16 108.6 16 128c0 198.5 114.5 335.7 221.5 380.3 11.8 4.9 25.1 4.9 36.9 0C360.1 472.6 496 349.3 496 128c0-19.4-11.7-36.9-29.5-44.3zM256.1 446.3l-.1-381 175.9 73.3c-3.3 151.4-82.1 261.1-175.8 307.7z"/>
+                                                    </svg>
+                                                </span>
+                                            </div>
+                                            <div class="contents">
+                                                <div class="h4 mb-2">Intégrité</div>
+                                                <p>
+                                                    <span class="text-gray-500">
+                                                        Nous croyons en l'honnêteté, la transparence et l'éthique dans toutes nos interactions.
+                                                    </span>
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <div class="col col-12 col-md-6 col-lg-4 mb-4">
+                                        <div class="iconbox text-align-default iconbox-shadow-hover border shadow-md h-100 iconbox-md position-relative flex-column align-items-center justify-content-center text-center bg-white transition-all py-4 px-3">
+                                            <div class="iconbox-icon-wrap">
+                                                <span class="iconbox-icon-container h-90px w-90px mb-3 rounded-circle fs-3 bg-dim-red">
+                                                    <span class="iconbox-icon-hover-bg w-100 h-100 position-absolute top-0 left-0 rounded-inherit transition-opacity opacity-0 bg-red-200"></span>
+                                                    <svg class="w-35" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                                                        <path d="M256 384c9.6-31.9 29.5-59.1 49.2-86.2l0 0c5.2-7.1 10.4-14.2 15.4-21.4c19.8-28.5 31.4-63 31.4-100.3C352 78.8 273.2 0 176 0S0 78.8 0 176c0 37.3 11.6 71.9 31.4 100.3c5 7.2 10.2 14.3 15.4 21.4l0 0C66.5 324.9 86.4 352.1 96 384H256zM176 512c44.2 0 80-35.8 80-80V416H96v16c0 44.2 35.8 80 80 80zM96 176c0 8.8-7.2 16-16 16s-16-7.2-16-16c0-61.9 50.1-112 112-112c8.8 0 16 7.2 16 16s-7.2 16-16 16c-44.2 0-80 35.8-80 80z"/>
+                                                    </svg>
+                                                </span>
+                                            </div>
+                                            <div class="contents">
+                                                <div class="h4 mb-2">Efficacité</div>
+                                                <p>
+                                                    <span class="text-gray-500">
+                                                        Nous sommes constamment à la recherche de nouvelles idées et de solutions créatives pour répondre aux besoins de nos clients.
+                                                    </span>
+                                                </p>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="col col-12 col-md-6 col-lg-4 mb-4">
+                                        <div class="iconbox text-align-default iconbox-shadow-hover border shadow-md h-100 iconbox-md position-relative flex-column align-items-center justify-content-center text-center bg-white transition-all py-4 px-3">
+                                            <div class="iconbox-icon-wrap">
+                                                <span class="iconbox-icon-container mb-3 rounded-circle fs-3 bg-dim-green">
+                                                    <span class="iconbox-icon-hover-bg w-100 h-100 position-absolute top-0 left-0 rounded-inherit transition-opacity opacity-0 bg-green-200"></span>
+                                                    <svg class="w-35" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                                        <path d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"/>
+                                                    </svg>
+                                                </span>
+                                            </div>
+                                            <div class="contents">
+                                                <div class="h4 mb-2">Engagement</div>
+                                                <p>
+                                                    <span class="text-gray-500">
+                                                        Nous sommes dévoués à fournir un service client exceptionnel et à aider nos clients à atteindre leurs objectifs commerciaux.
+                                                    </span>
+                                                </p>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="py-5 py-lg-7 mt-0 mt-lg-0">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col col-12 text-center mb-5 z-1" data-custom-animations="true"
+                                         data-ca-options='{"triggerHandler": "inview", "animationTarget": "all-childs", "duration": "1800", "delay": "180", "ease": "power4.out", "direction": "forward", "initValues": {"y" : 30, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 0} , "animations": {"y" : 0, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 1}}'>
+                                        <div class="ld-fancy-heading dt-highlight-classic dt-highlight-grow-left">
+                                            <div class="h1 ld-fh-element mb-2 position-relative">Nos
+                                                <mark class="dt-highlight">
+                                                    <span class="dt-highlight-txt">
+                                                        <b class="dt-text-green">Certifications</b>
+                                                    </span>
+                                                    <span class="bottom-0 start-0 bg-dim-green dt-highlight-inner"></span>
+                                                </mark>
+
+                                                <figure class="position-absolute title_shape d-none d-lg-block">
+                                                    <img width="100" src="/theme_walto/static/src/img/svg/corner_1.svg" alt="Walto - shape"/>
+                                                </figure>
+                                            </div>
+                                            <p class="lead text-muted">Soyez assuré de notre engagement envers l'excellence grâce à nos certifications de qualité.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row align-items-stretch">
+                                    <div class="col col-12 col-md-6 mb-5">
+                                        <div class="row">
+                                            <div class="col-12 col-lg-4 text-center text-lg-start my-3 my-lg-0">
+                                                <img src="/theme_walto/static/src/img/odoo_logo.png" class="img img-fluid w-50 w-lg-100"/>
+                                            </div>
+                                            <div class="col-12 col-lg-offset-1 text-center text-lg-start">
+                                                <div class="h6">Nous sommes partenaire certifié d'Odoo</div>
+                                                <p>Travailler avec un partenaire Odoo vous offre l'expertise spécialisée nécessaire pour une implémentation fluide et réussie de la plateforme.</p>
+                                                <a class="btn btn-primary" href="https://www.odoo.com/fr_FR/partners/walto-1711571?country_id=20">En savoir plus</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col col-12 col-md-6 mb-5">
+                                        <div class="row">
+                                            <div class="col-12 col-lg-4 text-center text-lg-start my-3 my-lg-0">
+                                                <img src="/theme_walto/static/src/img/logo_cheque_entreprises.png" class="img img-fluid w-50 w-lg-100"/>
+                                            </div>
+                                            <div class="col-12 col-lg-offset-1 text-center text-lg-start">
+                                                <div class="h6">Walto est labellisé "Chèque-Entreprise"</div>
+                                                <p>
+                                                    En travaillant avec un prestataire labellisé, vous pouvez bénéficier de chèques entreprise qui permettent de financer 50% de nos prestations de conseils.
+                                                </p>
+                                                <a class="btn btn-primary" href="https://www.cheques-entreprises.be/cheques/maturite-numerique/">En savoir plus</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <t t-call="theme_walto.call_out">
+                            <t t-set="message" t-valuef="Notre expertise et notre engagement vous garantissent une solution sur mesure, adaptée à vos besoins."/>
+                        </t>
+
+                    </div> <!-- end Wrap -->
+                </t>
+            </t>
+        </field>
+    </record>
+    <data noupdate="0">
+        <record id="about_us_page" model="website.page">
+            <field name="url">/a-propos</field>
+            <field name="is_published">True</field>
+            <field name="view_id" ref="about_us_view"/>
+            <field name="track">True</field>
+        </record>
+    </data>
+
+</odoo>
