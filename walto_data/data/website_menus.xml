@@ -72,7 +72,7 @@
             <field name="website_id" ref="website.default_website"/>
             <field name="is_mega_menu" eval="True"/>
             <field name="mega_menu_content" type="xml">
-                <section class="s_mega_menu_little_icons overflow-hidden bg-white">
+                <section class="overflow-hidden bg-white">
                     <div class="container">
                         <div class="row align-items-stretch">
                             <div class="col-12 col-lg-8 py-4 d-flex align-items-center flex-wrap menu_services">
