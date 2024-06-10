@@ -39,7 +39,6 @@
         "views/pages/services/applications_mobile.xml",
 
         # Odoo
-        "views/pages/odoo/conseil.xml",
         "views/pages/odoo/developpement.xml",
         "views/pages/odoo/formation.xml",
         "views/pages/odoo/hebergement.xml",

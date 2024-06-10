@@ -16,7 +16,7 @@
                             </div>
                             <div class="module-img-1 position-absolute d-none d-lg-block"
                                  data-custom-animations="true"
-                                 data-ca-options='{"animationTarget": ".animation-element", "startDelay" : 3000, "ease" : ["power4.out"], "initValues": {"x": "100px", "opacity" : 0}, "animations": {"x": "0px", "opacity" : 1}}'>
+                                 data-ca-options='{"animationTarget": ".animation-element", "startDelay" : 0, "ease" : ["power4.out"], "initValues": {"x": "100px", "opacity" : 0}, "animations": {"x": "0px", "opacity" : 1}}'>
                                 <div class="dt-imggrp-single d-block position-relative w-100 max-w-full">
                                     <div class="dt-imggrp-img-container inline-flex position-relative align-items-center justify-content-center">
                                         <figure class="w-full relative animation-element">

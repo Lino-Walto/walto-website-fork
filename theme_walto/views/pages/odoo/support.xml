@@ -127,6 +127,168 @@
                             </div>
                         </section>
 
+
+                         <t t-call="theme_walto.page_title">
+                            <t t-set="page_title" t-valuef="Conseil"></t>
+                        </t>
+                        <section class="dt-section">
+                            <div class="container">
+                                <div class="row align-items-center">
+                                    <div class="col col-12 col-lg-6 col-xl-5" data-custom-animations="true"
+                                         data-ca-options='{"triggerHandler": "inview", "animationTarget": "all-childs", "duration": "1800", "delay": "180", "ease": "power4.out", "direction": "forward", "initValues": {"x" : 35, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 0} , "animations": {"x" : 0, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 1}}'>
+                                        <div class="ld-fancy-heading">
+                                            <p class="ld-fh-element mb-2 fs-5 text-body text-justify">
+                                                Chez Walto, nous comprenons que chaque entreprise est unique, c'est pourquoi nous offrons des services de conseil sur mesure pour répondre à vos besoins spécifiques. Notre équipe d'experts en conseil Odoo est là pour vous aider à maximiser la valeur de votre investissement dans Odoo et à atteindre vos objectifs commerciaux.
+                                            </p>
+
+                                        </div>
+                                    </div>
+                                    <div class="col col-12 col-lg-6 offset-xl-1 d-none d-lg-block">
+                                        <div class="dt-imggrp-container position-relative mb-3 transition-all">
+                                            <div class="dt-imggrp-single d-flex position-relative">
+                                                <div class="dt-imggrp-img-container w-100 position-relative d-inline-flex align-items-center justify-content-start">
+                                                    <figure class="w-100">
+                                                        <img class="rounded-3 w-100" src="/theme_walto/static/src/img/svg/pages/conseil.svg" alt="Walto - Conseil"/>
+                                                    </figure>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="py-5 mt-0 py-lg-7 mt-lg-6">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col col-12 text-center mb-5 z-1" data-custom-animations="true"
+                                         data-ca-options='{"triggerHandler": "inview", "animationTarget": "all-childs", "duration": "1800", "delay": "180", "ease": "power4.out", "direction": "forward", "initValues": {"y" : 30, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 0} , "animations": {"y" : 0, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 1}}'>
+                                        <div class="ld-fancy-heading dt-highlight-classic dt-highlight-grow-left">
+                                            <div class="h1 ld-fh-element mb-2 position-relative">Nos Services de
+
+                                                <mark class="dt-highlight">
+                                                    <span class="dt-highlight-txt">
+                                                        <b class="dt-text-primary">Conseil</b>
+                                                    </span>
+                                                    <span class="bottom-0 start-0 bg-dim-primary dt-highlight-inner"></span>
+                                                </mark>
+
+                                                <figure class="position-absolute title_shape d-none d-lg-block">
+                                                    <img width="100" src="/theme_walto/static/src/img/svg/corner_1.svg" alt="Walto - shape"/>
+                                                </figure>
+                                            </div>
+                                            <p class="lead text-muted">Expertise et Conseils Adaptés à Vos Besoins</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row align-items-stretch justify-content-center">
+                                    <div class="col col-12 col-md-6 col-lg-4 mb-4">
+                                        <div class="iconbox text-align-default border shadow-md h-100 iconbox-shadow-hover iconbox-md position-relative flex-column align-items-center justify-content-center text-center bg-white transition-all py-4 px-3">
+                                            <div class="iconbox-icon-wrap">
+                                                <span class="iconbox-icon-container mb-3 rounded-circle fs-3 bg-dim-purple">
+                                                    <svg class="w-35" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                                        <path d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"/>
+                                                    </svg>
+                                                </span>
+                                            </div>
+                                            <div class="contents">
+                                                <div class="h4 mb-2">Analyse des Besoins</div>
+                                                <p>
+                                                    <span class="text-gray-500">
+                                                        Nous commençons par une analyse approfondie de vos besoins métier et de vos processus existants pour identifier les opportunités d'amélioration et de croissance.
+                                                    </span>
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <div class="col col-12 col-md-6 col-lg-4 mb-4">
+                                        <div class="iconbox text-align-default iconbox-shadow-hover border shadow-md h-100 iconbox-md position-relative flex-column align-items-center justify-content-center text-center bg-white transition-all py-4 px-3">
+                                            <div class="iconbox-icon-wrap">
+                                                <span class="iconbox-icon-container h-90px w-90px mb-3 rounded-circle fs-3 bg-dim-red">
+                                                    <svg class="w-35" mlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                                                        <path d="M256 384c9.6-31.9 29.5-59.1 49.2-86.2l0 0c5.2-7.1 10.4-14.2 15.4-21.4c19.8-28.5 31.4-63 31.4-100.3C352 78.8 273.2 0 176 0S0 78.8 0 176c0 37.3 11.6 71.9 31.4 100.3c5 7.2 10.2 14.3 15.4 21.4l0 0C66.5 324.9 86.4 352.1 96 384H256zM176 512c44.2 0 80-35.8 80-80V416H96v16c0 44.2 35.8 80 80 80zM96 176c0 8.8-7.2 16-16 16s-16-7.2-16-16c0-61.9 50.1-112 112-112c8.8 0 16 7.2 16 16s-7.2 16-16 16c-44.2 0-80 35.8-80 80z"/>
+                                                    </svg>
+                                                </span>
+                                            </div>
+                                            <div class="contents">
+                                                <div class="h4 mb-2">Stratégie Odoo</div>
+                                                <p>
+                                                    <span class="text-gray-500">
+                                                        Nous élaborons une stratégie sur mesure pour l'implémentation, la personnalisation et l'intégration d'Odoo dans votre entreprise, en tenant compte de vos objectifs à court et à long terme.
+                                                    </span>
+                                                </p>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="col col-12 col-md-6 col-lg-4 mb-4">
+                                        <div class="iconbox text-align-default iconbox-shadow-hover border shadow-md h-100 iconbox-md position-relative flex-column align-items-center justify-content-center text-center bg-white transition-all py-4 px-3">
+                                            <div class="iconbox-icon-wrap">
+                                                <span class="iconbox-icon-container mb-3 rounded-circle fs-3 bg-dim-green">
+                                                    <svg class="w-35" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512">
+                                                        <path d="M512.1 191l-8.2 14.3c-3 5.3-9.4 7.5-15.1 5.4-11.8-4.4-22.6-10.7-32.1-18.6-4.6-3.8-5.8-10.5-2.8-15.7l8.2-14.3c-6.9-8-12.3-17.3-15.9-27.4h-16.5c-6 0-11.2-4.3-12.2-10.3-2-12-2.1-24.6 0-37.1 1-6 6.2-10.4 12.2-10.4h16.5c3.6-10.1 9-19.4 15.9-27.4l-8.2-14.3c-3-5.2-1.9-11.9 2.8-15.7 9.5-7.9 20.4-14.2 32.1-18.6 5.7-2.1 12.1.1 15.1 5.4l8.2 14.3c10.5-1.9 21.2-1.9 31.7 0L552 6.3c3-5.3 9.4-7.5 15.1-5.4 11.8 4.4 22.6 10.7 32.1 18.6 4.6 3.8 5.8 10.5 2.8 15.7l-8.2 14.3c6.9 8 12.3 17.3 15.9 27.4h16.5c6 0 11.2 4.3 12.2 10.3 2 12 2.1 24.6 0 37.1-1 6-6.2 10.4-12.2 10.4h-16.5c-3.6 10.1-9 19.4-15.9 27.4l8.2 14.3c3 5.2 1.9 11.9-2.8 15.7-9.5 7.9-20.4 14.2-32.1 18.6-5.7 2.1-12.1-.1-15.1-5.4l-8.2-14.3c-10.4 1.9-21.2 1.9-31.7 0zm-10.5-58.8c38.5 29.6 82.4-14.3 52.8-52.8-38.5-29.7-82.4 14.3-52.8 52.8zM386.3 286.1l33.7 16.8c10.1 5.8 14.5 18.1 10.5 29.1-8.9 24.2-26.4 46.4-42.6 65.8-7.4 8.9-20.2 11.1-30.3 5.3l-29.1-16.8c-16 13.7-34.6 24.6-54.9 31.7v33.6c0 11.6-8.3 21.6-19.7 23.6-24.6 4.2-50.4 4.4-75.9 0-11.5-2-20-11.9-20-23.6V418c-20.3-7.2-38.9-18-54.9-31.7L74 403c-10 5.8-22.9 3.6-30.3-5.3-16.2-19.4-33.3-41.6-42.2-65.7-4-10.9.4-23.2 10.5-29.1l33.3-16.8c-3.9-20.9-3.9-42.4 0-63.4L12 205.8c-10.1-5.8-14.6-18.1-10.5-29 8.9-24.2 26-46.4 42.2-65.8 7.4-8.9 20.2-11.1 30.3-5.3l29.1 16.8c16-13.7 34.6-24.6 54.9-31.7V57.1c0-11.5 8.2-21.5 19.6-23.5 24.6-4.2 50.5-4.4 76-.1 11.5 2 20 11.9 20 23.6v33.6c20.3 7.2 38.9 18 54.9 31.7l29.1-16.8c10-5.8 22.9-3.6 30.3 5.3 16.2 19.4 33.2 41.6 42.1 65.8 4 10.9.1 23.2-10 29.1l-33.7 16.8c3.9 21 3.9 42.5 0 63.5zm-117.6 21.1c59.2-77-28.7-164.9-105.7-105.7-59.2 77 28.7 164.9 105.7 105.7zm243.4 182.7l-8.2 14.3c-3 5.3-9.4 7.5-15.1 5.4-11.8-4.4-22.6-10.7-32.1-18.6-4.6-3.8-5.8-10.5-2.8-15.7l8.2-14.3c-6.9-8-12.3-17.3-15.9-27.4h-16.5c-6 0-11.2-4.3-12.2-10.3-2-12-2.1-24.6 0-37.1 1-6 6.2-10.4 12.2-10.4h16.5c3.6-10.1 9-19.4 15.9-27.4l-8.2-14.3c-3-5.2-1.9-11.9 2.8-15.7 9.5-7.9 20.4-14.2 32.1-18.6 5.7-2.1 12.1.1 15.1 5.4l8.2 14.3c10.5-1.9 21.2-1.9 31.7 0l8.2-14.3c3-5.3 9.4-7.5 15.1-5.4 11.8 4.4 22.6 10.7 32.1 18.6 4.6 3.8 5.8 10.5 2.8 15.7l-8.2 14.3c6.9 8 12.3 17.3 15.9 27.4h16.5c6 0 11.2 4.3 12.2 10.3 2 12 2.1 24.6 0 37.1-1 6-6.2 10.4-12.2 10.4h-16.5c-3.6 10.1-9 19.4-15.9 27.4l8.2 14.3c3 5.2 1.9 11.9-2.8 15.7-9.5 7.9-20.4 14.2-32.1 18.6-5.7 2.1-12.1-.1-15.1-5.4l-8.2-14.3c-10.4 1.9-21.2 1.9-31.7 0zM501.6 431c38.5 29.6 82.4-14.3 52.8-52.8-38.5-29.6-82.4 14.3-52.8 52.8z"/>
+                                                    </svg>
+                                                </span>
+                                            </div>
+                                            <div class="contents">
+                                                <div class="h4 mb-2">Optimisation des Processus</div>
+                                                <p>
+                                                    <span class="text-gray-500">
+                                                        Nous vous aidons à optimiser vos processus métier grâce à l'utilisation efficace des fonctionnalités d'Odoo, en veillant à ce que votre entreprise fonctionne de manière efficace et rentable.
+                                                    </span>
+                                                </p>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="col col-12 col-md-6 col-lg-4 mb-4">
+                                        <div class="iconbox text-align-default iconbox-shadow-hover border shadow-md h-100 iconbox-md position-relative flex-column align-items-center justify-content-center text-center bg-white transition-all py-4 px-3">
+                                            <div class="iconbox-icon-wrap">
+                                                <span class="iconbox-icon-container mb-3 rounded-circle fs-3 bg-dim-yellow">
+                                                    <svg class="w-35" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512">
+                                                        <path d="M488 192H336v56c0 39.7-32.3 72-72 72s-72-32.3-72-72V126.4l-64.9 39C107.8 176.9 96 197.8 96 220.2v47.3l-80 46.2C.7 322.5-4.6 342.1 4.3 357.4l80 138.6c8.8 15.3 28.4 20.5 43.7 11.7L231.4 448H368c35.3 0 64-28.7 64-64h16c17.7 0 32-14.3 32-32v-64h8c13.3 0 24-10.7 24-24v-48c0-13.3-10.7-24-24-24zm147.7-37.4L555.7 16C546.9.7 527.3-4.5 512 4.3L408.6 64H306.4c-12 0-23.7 3.4-33.9 9.7L239 94.6c-9.4 5.8-15 16.1-15 27.1V248c0 22.1 17.9 40 40 40s40-17.9 40-40v-88h184c30.9 0 56 25.1 56 56v28.5l80-46.2c15.3-8.9 20.5-28.4 11.7-43.7z"/>
+                                                    </svg>
+                                                </span>
+                                            </div>
+                                            <div class="contents">
+                                                <div class="h4 mb-2">Formation et Accompagnement</div>
+                                                <p>
+                                                    <span class="text-gray-500">
+                                                        Nous proposons une formation complète pour votre équipe afin de maximiser l'adoption et l'utilisation d'Odoo, ainsi qu'un accompagnement continu pour vous soutenir tout au long de votre parcours avec Odoo.
+                                                    </span>
+                                                </p>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="col col-12 col-md-6 col-lg-4 mb-4">
+                                        <div class="iconbox text-align-default iconbox-shadow-hover border shadow-md h-100 iconbox-md position-relative flex-column align-items-center justify-content-center text-center bg-white transition-all py-4 px-3">
+                                            <div class="iconbox-icon-wrap">
+                                                <span class="iconbox-icon-container mb-3 rounded-circle fs-3 bg-dim-sky">
+                                                    <svg class="w-35" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                                        <path d="M367.2 412.5C335.9 434.9 297.5 448 256 448s-79.9-13.1-111.2-35.5l58-58c15.8 8.6 34 13.5 53.3 13.5s37.4-4.9 53.3-13.5l58 58zm90.7 .8c33.8-43.4 54-98 54-157.3s-20.2-113.9-54-157.3c9-12.5 7.9-30.1-3.4-41.3S425.8 45 413.3 54C369.9 20.2 315.3 0 256 0S142.1 20.2 98.7 54c-12.5-9-30.1-7.9-41.3 3.4S45 86.2 54 98.7C20.2 142.1 0 196.7 0 256s20.2 113.9 54 157.3c-9 12.5-7.9 30.1 3.4 41.3S86.2 467 98.7 458c43.4 33.8 98 54 157.3 54s113.9-20.2 157.3-54c12.5 9 30.1 7.9 41.3-3.4s12.4-28.8 3.4-41.3zm-45.5-46.1l-58-58c8.6-15.8 13.5-34 13.5-53.3s-4.9-37.4-13.5-53.3l58-58C434.9 176.1 448 214.5 448 256s-13.1 79.9-35.5 111.2zM367.2 99.5l-58 58c-15.8-8.6-34-13.5-53.3-13.5s-37.4 4.9-53.3 13.5l-58-58C176.1 77.1 214.5 64 256 64s79.9 13.1 111.2 35.5zM157.5 309.3l-58 58C77.1 335.9 64 297.5 64 256s13.1-79.9 35.5-111.2l58 58c-8.6 15.8-13.5 34-13.5 53.3s4.9 37.4 13.5 53.3zM208 256a48 48 0 1 1 96 0 48 48 0 1 1 -96 0z"/>
+                                                    </svg>
+                                                </span>
+                                            </div>
+                                            <div class="contents">
+                                                <div class="h4 mb-2">Support et Maintenance</div>
+                                                <p>
+                                                    <span class="text-gray-500">
+                                                        Notre équipe de support dédiée est là pour répondre à toutes vos questions et préoccupations, et nous vous offrons également des services de maintenance pour assurer le bon fonctionnement continu de votre système Odoo.
+                                                    </span>
+                                                </p>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+
+
                         <t t-call="theme_walto.call_out">
                             <t t-set="message" t-valuef="Accélérez votre réussite avec une équipe dévouée pour une expérience exceptionnelle."/>
                         </t>
