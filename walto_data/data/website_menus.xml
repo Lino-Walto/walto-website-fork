@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <odoo>
-    <data noupdate="1">
+    <data noupdate="0">
         <!--   Menu for pages     -->
         <delete model="website.menu" id="website.menu_contactus"/>
         <delete model="website.menu" id="website.menu_home"/>
