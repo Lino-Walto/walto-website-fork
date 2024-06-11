@@ -1359,8 +1359,9 @@ h6 {
     height: 20px;
     position: absolute;
     top: calc(100% - 20px);
-    right: calc(100% - 25px);
-    opacity: 0;
+    /*right: calc(100% - 25px);*/
+    right: -25px;
+    opacity: 1;
     fill: currentColor;
 }
 
@@ -1384,7 +1385,7 @@ h6 {
 .dt-animations-done .dt-highlight-custom .dt-highlight .dt-highlight-pen,
 .dt-unit-animation-done .dt-highlight-custom .dt-highlight .dt-highlight-pen {
     opacity: 1;
-    animation: penAnimation 0.85s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+    /*animation: penAnimation 0.85s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;*/
 }
 
 .dt-highlight-custom-3 .dt-highlight .dt-highlight-brush-svg-3 {
