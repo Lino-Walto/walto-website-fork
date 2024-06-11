@@ -21,7 +21,7 @@
                                 <div class="col-12 col-lg-6 mx-auto">
                                     <div class="w-100 position-relative d-flex p-3">
                                         <figure class="dt-imggrp-single position-absolute -top-25percent icon_footer" data-float="ease-in-out">
-                                            <img width="100" src="/theme_walto/static/src/img/home/icon_footer.svg" alt="shape"/>
+                                            <img width="100" height="100" src="/theme_walto/static/src/img/home/icon_footer.svg" alt="shape"/>
                                         </figure>
                                         <div class="w-100 d-flex flex-wrap bg-white transition-all shadow-md mt-0 rounded border">
                                             <div class="w-50 d-flex flex-column">

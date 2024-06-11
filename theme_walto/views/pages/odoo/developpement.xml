@@ -29,7 +29,7 @@
                                             <div class="dt-imggrp-single d-flex position-relative">
                                                 <div class="dt-imggrp-img-container w-100 position-relative d-inline-flex align-items-center justify-content-start">
                                                     <figure class="w-100">
-                                                        <img class="rounded-3 w-100" src="/theme_walto/static/src/img/svg/pages/developpement.svg" alt="Walto - Développement"/>
+                                                        <img class="rounded-3 w-100"  width="640" height="360" src="/theme_walto/static/src/img/svg/pages/developpement.svg" alt="Walto - Développement"/>
 
                                                     </figure>
                                                 </div>
@@ -56,7 +56,7 @@
                                                 </mark>
 
                                                 <figure class="position-absolute title_shape d-none d-lg-block">
-                                                    <img width="100" src="/theme_walto/static/src/img/svg/corner_1.svg" alt="Walto - shape"/>
+                                                    <img width="100" height="100" src="/theme_walto/static/src/img/svg/corner_1.svg" alt="Walto - shape"/>
                                                 </figure>
                                             </div>
                                             <p class="lead text-muted">Transformez Vos Idées en Réalité avec Nos Solutions Adaptées</p>
@@ -300,7 +300,7 @@
                                             <div class="dt-imggrp-single d-flex position-relative">
                                                 <div class="dt-imggrp-img-container w-100 position-relative d-inline-flex align-items-center justify-content-start">
                                                     <figure class="w-100">
-                                                        <img class="rounded-3 w-100" src="/theme_walto/static/src/img/svg/pages/developpement_excellence.svg" alt="Walto - Développement"/>
+                                                        <img class="rounded-3 w-100"  width="640" height="360" src="/theme_walto/static/src/img/svg/pages/developpement_excellence.svg" alt="Walto - Développement"/>
 
                                                     </figure>
                                                 </div>

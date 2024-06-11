@@ -60,7 +60,7 @@
                         <t t-foreach="references" t-as="reference">
                             <div class="d-inline-flex align-items-center justify-content-center dt-block-hover--flip references-bloc border bg-white px-1 py-2 m-3">
                                 <div>
-                                    <img class="dt-block-hover__img dt-block-hover__main--flip-vert"
+                                    <img class="dt-block-hover__img dt-block-hover__main--flip-vert" width="125" height="125"
                                          t-att-alt="reference.name" t-att-src="image_data_uri(reference.logo) if reference.logo else '/web/static/img/placeholder.png'"
                                     />
                                 </div>
@@ -429,27 +429,31 @@
                 <div class="row">
                     <div class="mb-4 col-md-3">
                         <div class="counter-box text-primary display-2 fw-bold text-center">
-                            <span class="counter">12</span><span>+</span>
+                            <span class="counter">12</span>
+                            <span>+</span>
                             <p class="fs-5 dt-text-bottom z-2 text-muted">Années d'Expérience</p>
                         </div>
                     </div>
 
                     <div class="mb-4 col-md-3">
                         <div class="counter-box text-primary display-2 fw-bold text-center">
-                            <span class="counter">200</span><span>+</span>
+                            <span class="counter">200</span>
+                            <span>+</span>
                             <p class="fs-5  dt-text-bottom z-2 text-muted">Projets Réussis</p>
                         </div>
                     </div>
 
                     <div class="mb-4 col-md-3">
                         <div class="counter-box text-primary display-2 fw-bold text-center">
-                            <span class="counter">8</span><span>+</span>
+                            <span class="counter">8</span>
+                            <span>+</span>
                             <p class="fs-5  dt-text-bottom z-2 text-muted">Experts Qualifiés</p>
                         </div>
                     </div>
                     <div class="mb-4 col-md-3">
                         <div class="counter-box text-primary display-2 fw-bold text-center">
-                            <span class="counter">20</span><span>+</span>
+                            <span class="counter">20</span>
+                            <span>+</span>
                             <p class="fs-5  dt-text-bottom z-2 text-muted">Secteurs d'activités</p>
                         </div>
                     </div>
@@ -671,7 +675,7 @@
                                 </mark>
 
                                 <figure class="position-absolute title_shape d-none d-lg-block">
-                                    <img width="100" src="/theme_walto/static/src/img/svg/corner_1.svg" alt="Walto - shape"/>
+                                    <img width="100" height="100" src="/theme_walto/static/src/img/svg/corner_1.svg" alt="Walto - shape"/>
                                 </figure>
                             </div>
                             <p class="lead text-muted">Nous offrons une gamme complète de services Odoo pour répondre à vos besoins spécifiques.
@@ -869,7 +873,7 @@
                                 <div class="dt-imggrp-single d-block position-relative">
                                     <div class="dt-imggrp-img-container d-inline-flex position-relative align-items-center justify-content-center w-50 animation-element">
                                         <figure class=" position-absolute top-0 d-none d-xl-block" data-float="ease-in-out">
-                                            <img width="200" src="/theme_walto/static/src/img/svg/rocket.svg" alt="Walto - shape"/>
+                                            <img width="200" height="200" src="/theme_walto/static/src/img/svg/rocket.svg" alt="Walto - shape"/>
                                         </figure>
                                     </div>
                                 </div>
@@ -1006,7 +1010,7 @@
                             <div class="dt-imggrp-single d-flex position-relative">
                                 <div class="dt-imggrp-img-container w-100 position-relative d-inline-flex align-items-center justify-content-start">
                                     <figure class="w-100">
-                                        <img class="rounded-3 w-100" src="/theme_walto/static/src/img/svg/pages/partnership.svg" alt="Walto -  Votre partenaire digitalisation"/>
+                                        <img class="rounded-3 w-100" width="630" height="420" src="/theme_walto/static/src/img/svg/pages/partnership.svg" alt="Walto -  Votre partenaire digitalisation"/>
                                     </figure>
                                 </div>
                             </div>
@@ -1104,7 +1108,7 @@
                             <div class="dt-imggrp-single d-flex position-relative">
                                 <div class="dt-imggrp-img-container w-100 position-relative d-inline-flex align-items-center justify-content-start">
                                     <figure class="w-100">
-                                        <img src="/theme_walto/static/src/img/svg/pages/bi_home.svg" alt="Walto - Votre partenaire digitalisation"/>
+                                        <img src="/theme_walto/static/src/img/svg/pages/bi_home.svg" width="640" height="360" alt="Walto - Votre partenaire digitalisation"/>
                                     </figure>
                                 </div>
                             </div>
@@ -1170,7 +1174,7 @@
                             <div class="dt-imggrp-single d-flex position-relative">
                                 <div class="dt-imggrp-img-container w-100 position-relative d-inline-flex align-items-center justify-content-start">
                                     <figure class="w-100">
-                                        <img src="/theme_walto/static/src/img/svg/pages/site_web_home.svg" alt="Walto - Votre partenaire digitalisation"/>
+                                        <img src="/theme_walto/static/src/img/svg/pages/site_web_home.svg" width="640" height="360" alt="Walto - Votre partenaire digitalisation"/>
                                     </figure>
                                 </div>
                             </div>
@@ -1288,12 +1292,7 @@
             <div class="container">
                 <div class="row align-items-center">
                     <div class="col col-12 col-lg-6 col-xl-5 order-2 order-lg-0 my-5 my-lg-0">
-                        <!--<video poster="/theme_walto/static/src/img/home/video_poster.jpg"
-                               loop="loop"
-                               muted="muted" autoplay="" controls="" playsinline="" class="img-thumbnail" id="video_homepage">
-                            <source src="/theme_walto/static/src/video/video_homepage.webm" type="video/mp4"/>
-                        </video>-->
-                        <iframe frameborder="0" contenteditable="false" allowfullscreen="allowfullscreen" src="//www.youtube.com/embed/nbso3NVz3p8?rel=0&amp;autoplay=1&amp;mute=1&amp;enablejsapi=1&amp;controls=0&amp;loop=1&amp;playlist=nbso3NVz3p8" style="width: 100%;height: 293px;"></iframe>
+                        <iframe frameborder="0" contenteditable="false" allowfullscreen="allowfullscreen" src="https://www.youtube.com/embed/nbso3NVz3p8?rel=0&amp;autoplay=1&amp;mute=1&amp;enablejsapi=1&amp;controls=0&amp;loop=1&amp;playlist=nbso3NVz3p8" width="640" height="360"></iframe>
                     </div>
                     <div class="col col-12 col-lg-6 offset-xl-1" data-custom-animations="true"
                          data-ca-options='{"triggerHandler": "inview", "animationTarget": "all-childs", "duration": "1800", "delay": "180", "ease": "power4.out", "direction": "forward", "initValues": {"x" : 35, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 0} , "animations": {"x" : 0, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 1}}'>
