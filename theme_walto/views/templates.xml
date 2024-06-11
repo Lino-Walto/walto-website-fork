@@ -1292,7 +1292,7 @@
             <div class="container">
                 <div class="row align-items-center">
                     <div class="col col-12 col-lg-6 col-xl-5 order-2 order-lg-0 my-5 my-lg-0">
-                        <iframe frameborder="0" contenteditable="false" allowfullscreen="allowfullscreen" src="https://www.youtube.com/embed/nbso3NVz3p8?rel=0&amp;autoplay=1&amp;mute=1&amp;enablejsapi=1&amp;controls=0&amp;loop=1&amp;playlist=nbso3NVz3p8" width="640" height="360"></iframe>
+                        <iframe loading="lazy" frameborder="0" contenteditable="false" allowfullscreen="allowfullscreen" src="https://www.youtube.com/embed/nbso3NVz3p8?rel=0&amp;autoplay=1&amp;mute=1&amp;enablejsapi=1&amp;controls=0&amp;loop=1&amp;playlist=nbso3NVz3p8" width="640" height="360"></iframe>
                     </div>
                     <div class="col col-12 col-lg-6 offset-xl-1" data-custom-animations="true"
                          data-ca-options='{"triggerHandler": "inview", "animationTarget": "all-childs", "duration": "1800", "delay": "180", "ease": "power4.out", "direction": "forward", "initValues": {"x" : 35, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 0} , "animations": {"x" : 0, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 1}}'>
