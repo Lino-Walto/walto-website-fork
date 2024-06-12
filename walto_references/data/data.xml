@@ -10,116 +10,121 @@
             <field name="logo" type="base64" file="walto_references/static/src/img/references/12622457_203930433288012_2447817345245643013_o - Copie.jpg"/>
         </record>
         <record id="reference_0003" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">a2818</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/a2618.jpg"/>
         </record>
         <record id="reference_0004" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">Archi2000</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/archi2000.png"/>
         </record>
         <record id="reference_0005" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">Azurtis</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/azurtis.png"/>
         </record>
         <record id="reference_0006" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">CaroMaintenance</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/caro.png"/>
         </record>
         <record id="reference_0007" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">CMA Imaging</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/cma.png"/>
         </record>
         <record id="reference_0008" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">HelpIT</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/cropped-HelpIT-logo-site-web.png"/>
         </record>
         <record id="reference_0009" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">DefiElec</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/defielec.png"/>
         </record>
         <record id="reference_0010" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">Domestic Services</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/domestic.png"/>
         </record>
         <record id="reference_0011" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">EN.CO.RE</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/encore_sa.jpg"/>
         </record>
         <record id="reference_0012" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">Enerdeal</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/enerdeallogoblue2.png"/>
         </record>
         <record id="reference_0013" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">La Belge</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/labelge-logo_1.png"/>
         </record>
         <record id="reference_0014" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">EuropAventure</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/logo.jpg"/>
         </record>
         <record id="reference_0015" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">Gades</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/logo.png"/>
         </record>
         <record id="reference_0016" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">MaisonSaintG</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/logo.svg"/>
         </record>
         <record id="reference_0017" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">Everko</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/logo grey background everko.png"/>
         </record>
         <record id="reference_0018" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">XLG</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/Logo XLG - 4 Business Lines - no bord.png"/>
         </record>
         <record id="reference_0019" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">BC Maintenance</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/logo-bcmaintenance.png"/>
         </record>
         <record id="reference_0020" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">Trinergy</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/logo-footer-trinergy.png"/>
         </record>
         <record id="reference_0021" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">MDM</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/logo_MDM.png"/>
         </record>
         <record id="reference_0022" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">U-Smile</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/logo_pdf.png"/>
         </record>
         <record id="reference_0023" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">MastherCell</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/MTC_logo_BLUE.png"/>
         </record>
         <record id="reference_0024" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">NeoGroup</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/neogroup.png"/>
         </record>
         <record id="reference_0025" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">Ovizio</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/Ovizio_logo.png"/>
         </record>
         <record id="reference_0026" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">Pharmacies Servais</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/PharmacieServais_Horiz_Vert_RVB.png"/>
         </record>
         <record id="reference_0027" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">Solinfis</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/Solinfis.svg"/>
         </record>
         <record id="reference_0028" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">Taco Systems</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/Tacosystems votre Expert Apple.png"/>
         </record>
         <record id="reference_0029" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">Tempco</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/tempco-sa-logo-1569399030.jpg"/>
         </record>
         <record id="reference_0030" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">U-Power</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/upowertransparent.png"/>
         </record>
+
+
+
+
+        
     </data>
 </odoo>
