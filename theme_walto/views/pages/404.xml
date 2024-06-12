@@ -10,7 +10,7 @@
                     <div class="row h-100 align-items-center justify-content-center">
                         <div class="col-md-9 col-lg-7 col-xl-6 col-xxl-5">
                             <div class="py-3">
-                                <img src="/theme_walto/static/src/img/svg/404.svg" alt="Waltoo - 404"/>
+                                <img width="640" height="360" src="/theme_walto/static/src/img/svg/404.svg" alt="Waltoo - 404"/>
                             </div>
                             <div class="block-text text-center mt-4">
                                 <h3>Oops! Nous n'avons pas pu trouver la page que vous recherchez !</h3>

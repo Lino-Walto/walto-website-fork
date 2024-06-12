@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <odoo>
+
     <template id="homepage_inherit" inherit_id="website.homepage" name="Walto Homepage">
+        <xpath expr="//t[@t-call='website.layout']/*" position="before">
+            <t t-set="head">
+                <link rel="preload" href="https://www.youtube.com/embed/nbso3NVz3p8" as="document"/>
+            </t>
+        </xpath>
         <xpath expr="//div[@id='wrap']" position="before">
             <t t-set="pageName" t-value="pageName + ' walto_homepage'"/>
         </xpath>
@@ -20,19 +26,21 @@
                                 <div class="dt-imggrp-single d-block position-relative w-100 max-w-full">
                                     <div class="dt-imggrp-img-container inline-flex position-relative align-items-center justify-content-center">
                                         <figure class="w-full relative animation-element">
-                                            <img width="100" src="/theme_walto/static/src/img/home/icon_1.svg" alt="Walto - shape"/>
+                                            <img width="100" height="100" src="/theme_walto/static/src/img/home/icon_1.svg" alt="Walto - shape"/>
                                         </figure>
                                     </div>
                                 </div>
                             </div>
                             <div class="container py-9 d-flex flex-wrap justify-content-around">
-                                <div class="col-12 position-relative d-flex flex-column align-items-center justify-content-center module-middle"
-                                     data-custom-animations="true" data-ca-options='{"animationTarget": "h1, p, .btn, figure", "duration" : 1000, "startDelay" : 350, "delay" : 65, "ease": "expo.out", "initValues": {"y": "100px", "scaleX" : 1.5, "scaleY" : 1.5, "opacity" : 0}, "animations": {"y": "0px", "scaleX" : 1, "scaleY" : 1, "opacity" : 1}}'>
+                                <div class="col-12 position-relative d-flex flex-column align-items-center justify-content-center module-middle">
+<!--                                     data-custom-animations="true" -->
+<!--                                     data-ca-options='{"animationTarget": "h1, p, .btn, figure", "duration" : 1000, "startDelay" : 50, "delay" : 65, "ease": "expo.out", "initValues": {"y": "100px", "scaleX" : 1.5, "scaleY" : 1.5, "opacity" : 0}, "animations": {"y": "0px", "scaleX" : 1, "scaleY" : 1, "opacity" : 1}}'-->
+
                                     <div class="module-img-2 position-absolute z-1 d-none d-lg-block">
                                         <div class="dt-imggrp-single d-block position-relative" data-float="ease-in-out">
                                             <div class="dt-imggrp-img-container d-inline-flex position-relative align-items-center justify-content-center">
                                                 <figure class="w-100 position-relative">
-                                                    <img width="50" src="/theme_walto/static/src/img/home/icon_2.svg" alt="Walto - shape"/>
+                                                    <img width="50" height="50" src="/theme_walto/static/src/img/home/icon_2.svg" alt="Walto - shape"/>
                                                 </figure>
                                             </div>
                                         </div>
@@ -41,7 +49,7 @@
                                         <div class="dt-imggrp-single d-block position-relative" data-float="ease-in-out">
                                             <div class="dt-imggrp-img-container d-inline-flex position-relative align-items-center justify-content-center">
                                                 <figure class="w-100 position-relative">
-                                                    <img width="60" src="/theme_walto/static/src/img/home/icon_3.svg" alt="Walto - shape"/>
+                                                    <img width="60" height="60" src="/theme_walto/static/src/img/home/icon_3.svg" alt="Walto - shape"/>
                                                 </figure>
                                             </div>
                                         </div>
@@ -50,13 +58,13 @@
                                         <div class="dt-imggrp-single d-block  position-relative" data-float="ease-in-out">
                                             <div class="dt-imggrp-img-container d-inline-flex position-relative align-items-center justify-content-center">
                                                 <figure class="w-100 position-relative">
-                                                    <img width="60" src="/theme_walto/static/src/img/home/icon_4.svg" alt="Walto - shape"/>
+                                                    <img width="60" height="60" src="/theme_walto/static/src/img/home/icon_4.svg" alt="Walto - shape"/>
                                                 </figure>
                                             </div>
                                         </div>
                                     </div>
-                                    <div class="ld-fancy-heading position-relative w-100 max-w-full text-center">
-                                        <h1 class="fw-bold ld-fh-element mb-3 d-inline-block position-relative dt-highlight-custom dt-highlight-custom-2 dt-split-lines display-1 text-black">
+                                    <div class="ld-fancy-heading position-relative w-100 max-w-full text-center dt-unit-animation-done">
+                                        <h1 class="fw-bold ld-fh-element mb-3 d-inline-block position-relative dt-highlight-custom dt-highlight-custom-2 dt-split-lines display-1 text-black dt-unit-animation-done">
                                             <span>Votre partenaire</span>
                                             <mark class="dt-highlight">
                                                 <span class="dt-highlight-txt">digitalisation</span>
@@ -161,16 +169,11 @@
                                                     <i class="fa fa-arrow-right"></i>
                                                 </span>
                                             </a>
-
-
                                         </div>
-
                                     </div>
-
                                 </div>
                             </div>
                         </section>
-
                     </div>
                 </div>
 

@@ -33,7 +33,7 @@
                                             <div class="dt-imggrp-single d-flex position-relative">
                                                 <div class="dt-imggrp-img-container w-100 position-relative d-inline-flex align-items-center justify-content-start">
                                                     <figure class="w-100">
-                                                        <img class="rounded-3 w-100" src="/theme_walto/static/src/img/svg/pages/site_web_ecommerce.svg" alt="Walto - Création de Sites Web Ecommerce"/>
+                                                        <img class="rounded-3 w-100"  width="640" height="360" src="/theme_walto/static/src/img/svg/pages/site_web_ecommerce.svg" alt="Walto - Création de Sites Web Ecommerce"/>
                                                     </figure>
                                                 </div>
                                             </div>

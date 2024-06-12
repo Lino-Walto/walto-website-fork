@@ -31,7 +31,7 @@
                                                 </mark>
 
                                                 <figure class="position-absolute title_shape d-none d-lg-block">
-                                                    <img width="100" src="/theme_walto/static/src/img/svg/corner_1.svg" alt="Walto - shape"/>
+                                                    <img width="100" height="100" src="/theme_walto/static/src/img/svg/corner_1.svg" alt="Walto - shape"/>
                                                 </figure>
                                             </div>
                                             <p class="lead text-muted">Nous offrons une gamme complète de services Odoo pour répondre à vos besoins spécifiques.
