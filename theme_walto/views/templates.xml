@@ -171,7 +171,7 @@
                                             </svg>
                                         </h3>
                                         <p class="text-body lead">
-                                            Chaque action que nous entreprenons est minutieusement conçue pour obtenir les meilleurs résultats. Nous croyons en l'amélioration continue et cherchons constamment à faire les choses de la meilleure façon possible.
+                                            Nous visons toujours des résultats rapides et concrets. Pas de perte de temps ou de travail inutile. Nous optimisons toujours votre retour sur investissement.
                                         </p>
                                     </div>
                                 </div>
@@ -427,13 +427,6 @@
         <section class="dt-section">
             <div class="container">
                 <div class="row">
-                    <div class="mb-4 col-md-3">
-                        <div class="counter-box text-primary display-2 fw-bold text-center">
-                            <span class="counter">12</span>
-                            <span>+</span>
-                            <p class="fs-5 dt-text-bottom z-2 text-muted">Années d'Expérience</p>
-                        </div>
-                    </div>
 
                     <div class="mb-4 col-md-3">
                         <div class="counter-box text-primary display-2 fw-bold text-center">
@@ -450,6 +443,7 @@
                             <p class="fs-5  dt-text-bottom z-2 text-muted">Experts Qualifiés</p>
                         </div>
                     </div>
+
                     <div class="mb-4 col-md-3">
                         <div class="counter-box text-primary display-2 fw-bold text-center">
                             <span class="counter">20</span>
@@ -457,6 +451,15 @@
                             <p class="fs-5  dt-text-bottom z-2 text-muted">Secteurs d'activités</p>
                         </div>
                     </div>
+
+                    <div class="mb-4 col-md-3">
+                        <div class="counter-box text-primary display-2 fw-bold text-center">
+                            <span class="counter">12</span>
+                            <span>+</span>
+                            <p class="fs-5 dt-text-bottom z-2 text-muted">Années d'existence</p>
+                        </div>
+                    </div>
+
                 </div>
             </div>
         </section>
@@ -988,10 +991,10 @@
                         <div class="ld-fancy-heading">
                             <p class="ld-fh-element mb-2 lead text-muted text-justify">
                                 <strong>Chez Walto,</strong>
-                                nous avons cultivé une expertise approfondie dans l'univers d'Odoo, la solution intégrée qui réinvente la gestion de vos processus métier. Notre équipe passionnée d'experts Odoo est là pour vous offrir une gamme étendue de services sur mesure, spécialement conçus pour vous aider à exploiter tout le potentiel de la solution Odoo.
+                                nous avons cultivé une expertise approfondie dans l'univers d'Odoo, la solution intégrée qui réinvente la gestion de votre entreprise. Notre équipe passionnée d'experts Odoo est là pour vous offrir une gamme étendue de services sur mesure, spécialement conçus pour vous aider à exploiter tout le potentiel de la solution Odoo.
                             </p>
                             <p class="ld-fh-element mt-4 mb-2 lead text-muted text-justify">
-                                Découvrez comment notre savoir-faire et notre engagement vous guident vers une gestion optimale et le succès dans votre secteur d'activité !
+                                Découvrez comment notre savoir-faire et notre engagement vous guident vers une gestion optimale et le succès !
                             </p>
                         </div>
                         <a href="/a-propos" class="mt-4 btn btn-solid rounded-pill border-none btn-hover-swp py-3 px-4  bg-slate-100 hover:text-white hover:bg-primary">
@@ -1055,6 +1058,13 @@
 
                         </div>
                         <ul class="list-unstyled list-done">
+
+                            <li class="lead text-muted mb-2">
+                                <span>
+                                    <i class="fa fa-check"></i>
+                                </span>
+                                Centralisation des données
+                            </li>
                             <li class="lead text-muted mb-2">
                                 <span>
                                     <i class="fa fa-check"></i>
@@ -1078,18 +1088,6 @@
                                     <i class="fa fa-check"></i>
                                 </span>
                                 Prévisions et modélisation
-                            </li>
-                            <li class="lead text-muted mb-2">
-                                <span>
-                                    <i class="fa fa-check"></i>
-                                </span>
-                                Formation et support
-                            </li>
-                            <li class="lead text-muted mb-2">
-                                <span>
-                                    <i class="fa fa-check"></i>
-                                </span>
-                                Centralisation des sources de données
                             </li>
 
                         </ul>
