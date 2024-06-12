@@ -2,11 +2,11 @@
 <odoo>
     <data noupdate="0">
         <record id="reference_0001" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">Damage Control</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/1-New-logo-XLG-Damage-Ccontrol-black-RGB.jpg"/>
         </record>
         <record id="reference_0002" model="website.reference">
-            <field name="name">Customer</field>
+            <field name="name">Jupette et Bermuda</field>
             <field name="logo" type="base64" file="walto_references/static/src/img/references/12622457_203930433288012_2447817345245643013_o - Copie.jpg"/>
         </record>
         <record id="reference_0003" model="website.reference">
