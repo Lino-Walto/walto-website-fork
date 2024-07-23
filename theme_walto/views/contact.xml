@@ -117,7 +117,7 @@
                                 <div class="card h-100 align-items-center py-5 px-3  contact-card card-2">
                                     <img width="60" class="mb-3" src="/theme_walto/static/src/img/svg/contact/email.svg" alt="Walto - Email"/>
                                     <h6 class="my-2 text-body">Envoyez-nous un email</h6>
-                                    <a class="text-body" href="info@walto.be">info@walto.be</a>
+                                    <a class="text-body" href="mailto:info@walto.be">info@walto.be</a>
                                 </div>
                             </div>
                             <div class="col-12 col-lg mb-4">
