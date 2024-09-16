@@ -110,7 +110,7 @@
                                 <div class="card h-100 align-items-center py-5 px-3 contact-card card-1">
                                     <img width="60" class="mb-3" src="/theme_walto/static/src/img/svg/contact/phone.svg" alt="Walto - Appelez-nous"/>
                                     <h6 class="my-2 text-body">Appelez-nous:</h6>
-                                    <a class="text-body" href="tel:+015982694756">+32473851416</a>
+                                    <a class="text-body" href="tel:+32473851416">+32473851416</a>
                                 </div>
                             </div>
                             <div class="col-12 col-lg mb-4">
