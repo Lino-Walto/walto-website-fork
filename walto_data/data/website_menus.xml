@@ -2,8 +2,8 @@
 <odoo>
     <data noupdate="0">
         <!--   Menu for pages     -->
-<!--        <delete model="website.menu" id="website.menu_contactus"/>-->
-<!--        <delete model="website.menu" id="website.menu_home"/>-->
+        <!--        <delete model="website.menu" id="website.menu_contactus"/>-->
+        <!--        <delete model="website.menu" id="website.menu_home"/>-->
 
         <record id="menu_home" model="website.menu">
             <field name="name">Accueil</field>
@@ -30,8 +30,8 @@
             <field name="sequence" type="int">10</field>
         </record>
         <record id="menu_services_sites_web" model="website.menu">
-            <field name="name">Sites web</field>
-            <field name="url">/sites-web</field>
+            <field name="name">Sites web &amp; E-Commerce</field>
+            <field name="url">/sites-web-ecommerce</field>
             <field name="parent_id" ref="walto_data.menu_services"/>
             <field name="website_id" ref="website.default_website"/>
             <field name="sequence" type="int">20</field>
@@ -57,13 +57,13 @@
             <field name="website_id" ref="website.default_website"/>
             <field name="sequence" type="int">41</field>
         </record>
-        <!--<record id="menu_services_hebergement" model="website.menu">-->
-            <!--<field name="name">Hébergement</field>-->
-            <!--<field name="url">/hebergement</field>-->
-            <!--<field name="parent_id" ref="walto_data.menu_services"/>-->
-            <!--<field name="website_id" ref="website.default_website"/>-->
-            <!--<field name="sequence" type="int">42</field>-->
-        <!--</record>-->
+        <record id="menu_services_facturation_electronique" model="website.menu">
+            <field name="name">Facturation électronique</field>
+            <field name="url">/facturation-electronique</field>
+            <field name="parent_id" ref="walto_data.menu_services"/>
+            <field name="website_id" ref="website.default_website"/>
+            <field name="sequence" type="int">42</field>
+        </record>
         <record id="menu_Odoo" model="website.menu">
             <field name="name">Odoo</field>
             <field name="url">#</field>

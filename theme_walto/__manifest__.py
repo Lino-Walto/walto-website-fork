@@ -50,6 +50,8 @@
         "views/pages/odoo/sites_web.xml",
         "views/pages/odoo/sites_web_ecommerce.xml",
 
+        "views/pages/facturation_electronique.xml",
+
         "views/contact.xml",
         "views/website_hr_recruitment.xml",
 
@@ -70,6 +72,8 @@
             # JS
             "theme_walto/static/src/vendors/gsap/minified/gsap.min.js",
             "theme_walto/static/src/vendors/particles.min.js",
+            "theme_walto/static/src/vendors/youtube/lite-yt-embed.css",
+            "theme_walto/static/src/vendors/youtube/lite-yt-embed.js",
             "theme_walto/static/src/js/*.js",
         ],
     },

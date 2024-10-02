@@ -90,37 +90,37 @@
                                      link-bold link-footer link-black-80 module-menu">
                                         <ul class="reset-ul inline-ul text-uppercase">
                                             <li class="me-2">
-                                                <a class="uppercase footer-link" href="/implementation">
+                                                <a class="uppercase footer-link" href="/implementation" aria-label="Implémentation">
                                                     <span class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"></span>
                                                     Implémentation
                                                 </a>
                                             </li>
                                             <li class="me-2">
-                                                <a class="uppercase footer-link" href="/personnalisation">
+                                                <a class="uppercase footer-link" href="/personnalisation" aria-label="Personnalisation">
                                                     <span class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"></span>
                                                     Personnalisation
                                                 </a>
                                             </li>
                                             <li class="me-2">
-                                                <a class="uppercase footer-link" href="/developpement">
+                                                <a class="uppercase footer-link" href="/developpement" aria-label="Développement">
                                                     <span class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"></span>
                                                     Développement
                                                 </a>
                                             </li>
                                             <li class="me-2">
-                                                <a class="uppercase footer-link" href="/integration">
+                                                <a class="uppercase footer-link" href="/integration" aria-label="Intégration">
                                                     <span class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"></span>
                                                     Intégration
                                                 </a>
                                             </li>
                                             <li class="me-2">
-                                                <a class="uppercase footer-link" href="/conseil">
+                                                <a class="uppercase footer-link" href="/conseil" aria-label="Conseil">
                                                     <span class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"></span>
                                                     Conseil
                                                 </a>
                                             </li>
                                             <li class="tracking-1">
-                                                <a class="uppercase footer-link" href="/migration">
+                                                <a class="uppercase footer-link" href="/migration" aria-label="Migration">
                                                     <span class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"></span>
                                                     Migration
                                                 </a>

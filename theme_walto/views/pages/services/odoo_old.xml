@@ -84,7 +84,7 @@
                                     <div class="col col-12 text-center mb-5 z-1" data-custom-animations="true"
                                          data-ca-options='{"triggerHandler": "inview", "animationTarget": "all-childs", "duration": "1800", "delay": "180", "ease": "power4.out", "direction": "forward", "initValues": {"y" : 30, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 0} , "animations": {"y" : 0, "transformOriginX" : 50, "transformOriginY" : 50, "transformOriginZ": "0px", "opacity" : 1}}'>
                                         <div class="ld-fancy-heading ld-fh-has-fill uppercase">
-                                            <h6 class="ld-fh-element rounded-pill py-2 px-3 mb-2 bg-dim-primary small text-uppercase fw-bold">Votre entreprise, boostée par Odoo</h6>
+                                            <div class="ld-fh-element h6 rounded-pill py-2 px-3 mb-2 bg-dim-primary small text-uppercase fw-bold">Votre entreprise, boostée par Odoo</div>
                                         </div>
                                         <div class="ld-fancy-heading dt-highlight-classic dt-highlight-grow-left">
                                             <div class="h1 ld-fh-element mb-2 position-relative">Nos services

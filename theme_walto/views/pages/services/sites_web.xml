@@ -322,7 +322,7 @@
     </record>
     <data noupdate="0">
         <record id="sites_web_walto_page" model="website.page">
-            <field name="url">/sites-web</field>
+            <field name="url">/sites-web-ecommerce</field>
             <field name="is_published">True</field>
             <field name="view_id" ref="sites_web_walto_view"/>
             <field name="track">True</field>

@@ -261,11 +261,19 @@
 .bg-purple-100 {
   background-color: rgba(141, 126, 255, 0.44);
   color: #8b34f5;
+  fill: #8b34f5;
 }
 
 .bg-blue-100 {
   background-color: rgba(82, 102, 255, 0.11);
   color: #6078ff;
+  fill: #6078ff;
+}
+
+.bg-blue-200 {
+  background-color: rgba(82, 102, 255, 0.11);
+  color: #6078ff;
+  fill: #6078ff;
 }
 
 .bg-sky-100 {
@@ -286,4 +294,5 @@
 .bg-green-100 {
   background-color: rgba(64, 202, 117, 0.15);
   color: #40ca75;
+  fill: #40ca75;
 }
