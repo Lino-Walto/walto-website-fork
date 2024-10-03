@@ -3,7 +3,7 @@
     <template id="custom_404" name="Custom Page 404" inherit_id="http_routing.404">
         <xpath expr="//div[@id='wrap']" position="replace">
             <div id="wrap" class="h-100">
-                <t t-raw="0"/>
+                <t t-out="0"/>
                 <t t-set="no_header" t-value="True"/>
                 <t t-set="no_footer" t-value="True"/>
                 <div class="container h-100">

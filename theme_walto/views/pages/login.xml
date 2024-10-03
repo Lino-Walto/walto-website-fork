@@ -28,7 +28,7 @@
                                             <span t-field="website.logo" class="logo-login" t-options="{'widget': 'image', 'width': 200, 'height': 40}" role="img"
                                                   t-att-aria-label="'Logo of %s' % website.name" t-att-title="website.name"/>
                                         </div>
-                                        <div class="oe_website_login_container text-start" t-raw="0"/>
+                                        <div class="oe_website_login_container text-start" t-out="0"/>
                                     </div>
                                 </div>
                             </div>

@@ -30,7 +30,7 @@
                     </li>
                 </ul>
                 <p t-if="reference.description">
-                    <t t-raw="reference.description"/>
+                    <t t-out="reference.description"/>
                 </p>
             </div>
         </div>
