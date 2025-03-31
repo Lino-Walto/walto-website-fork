@@ -95,12 +95,12 @@
                                                     Implémentation
                                                 </a>
                                             </li>
-                                            <li class="me-2">
-                                                <a class="uppercase footer-link" href="/personnalisation" aria-label="Personnalisation">
-                                                    <span class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"></span>
-                                                    Personnalisation
-                                                </a>
-                                            </li>
+                                            <!--<li class="me-2">-->
+                                                <!--<a class="uppercase footer-link" href="/personnalisation" aria-label="Personnalisation">-->
+                                                    <!--<span class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"></span>-->
+                                                    <!--Personnalisation-->
+                                                <!--</a>-->
+                                            <!--</li>-->
                                             <li class="me-2">
                                                 <a class="uppercase footer-link" href="/developpement" aria-label="Développement">
                                                     <span class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"></span>
@@ -113,12 +113,12 @@
                                                     Intégration
                                                 </a>
                                             </li>
-                                            <li class="me-2">
-                                                <a class="uppercase footer-link" href="/conseil" aria-label="Conseil">
-                                                    <span class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"></span>
-                                                    Conseil
-                                                </a>
-                                            </li>
+                                            <!--<li class="me-2">-->
+                                                <!--<a class="uppercase footer-link" href="/conseil" aria-label="Conseil">-->
+                                                    <!--<span class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"></span>-->
+                                                    <!--Conseil-->
+                                                <!--</a>-->
+                                            <!--</li>-->
                                             <li class="tracking-1">
                                                 <a class="uppercase footer-link" href="/migration" aria-label="Migration">
                                                     <span class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"></span>
