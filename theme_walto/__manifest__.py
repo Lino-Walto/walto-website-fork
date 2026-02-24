@@ -51,6 +51,7 @@
         "views/pages/odoo/sites_web_ecommerce.xml",
 
         "views/pages/facturation_electronique.xml",
+        "views/pages/employes_virtuels.xml",
 
         "views/contact.xml",
         "views/website_hr_recruitment.xml",

@@ -1,0 +1,535 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="employes_virtuels_view" model="ir.ui.view">
+        <field name="name">Employés Virtuels</field>
+        <field name="type">qweb</field>
+        <field name="key">theme_walto.employes_virtuels_view</field>
+        <field name="arch" type="xml">
+            <t name="Employés Virtuels" priority="29" t-name="theme_walto.employes_virtuels_view">
+                <t t-call="website.layout">
+                    <div id="wrap">
+                        
+                        <!-- HERO SECTION -->
+                        <section class="dt-section bg-dim-primary py-5 py-lg-7">
+                            <div class="container">
+                                <div class="row justify-content-center text-center">
+                                    <div class="col-lg-10" data-custom-animations="true"
+                                         data-ca-options='{"triggerHandler": "inview", "animationTarget": "all-childs", "duration": "1800", "delay": "180", "ease": "power4.out", "direction": "forward", "initValues": {"y" : 30, "opacity" : 0} , "animations": {"y" : 0, "opacity" : 1}}'>
+                                        <div class="ld-fancy-heading ld-fh-has-fill uppercase mb-3">
+                                            <div class="ld-fh-element h6 rounded-pill py-2 px-3 bg-white small text-uppercase fw-bold text-primary">Recrutement 2.0</div>
+                                        </div>
+                                        <h1 class="display-3 fw-bold mb-4">
+                                            Votre prochain employé 
+                                            <mark class="dt-highlight">
+                                                <span class="dt-highlight-txt text-primary">ne dort jamais</span>
+                                                <span class="bottom-0 start-0 bg-white dt-highlight-inner"></span>
+                                            </mark>
+                                        </h1>
+                                        <p class="lead fs-4 text-muted mb-5">
+                                            Des collaborateurs virtuels clés en main, opérationnels en 24h, 
+                                            disponibles 24h/24 et 7j/7. Comme un vrai employé... en mieux.
+                                        </p>
+                                        <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center">
+                                            <a href="#contact" class="btn btn-primary btn-lg px-5 py-3 rounded-pill fw-bold">
+                                                Recruter mon premier employé virtuel
+                                            </a>
+                                            <a href="#metiers" class="btn btn-outline-dark btn-lg px-5 py-3 rounded-pill fw-bold">
+                                                Voir les profils disponibles
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- LOGOS/Trust -->
+                        <section class="py-4 bg-white border-bottom">
+                            <div class="container">
+                                <p class="text-center text-muted small text-uppercase fw-bold mb-3">
+                                    Ils recrutent déjà des employés virtuels
+                                </p>
+                                <div class="row justify-content-center align-items-center g-4 opacity-50">
+                                    <div class="col-6 col-md-3 text-center">
+                                        <span class="h5 fw-bold text-muted">PME Belges</span>
+                                    </div>
+                                    <div class="col-6 col-md-3 text-center">
+                                        <span class="h5 fw-bold text-muted">Startups</span>
+                                    </div>
+                                    <div class="col-6 col-md-3 text-center">
+                                        <span class="h5 fw-bold text-muted">Indépendants</span>
+                                    </div>
+                                    <div class="col-6 col-md-3 text-center">
+                                        <span class="h5 fw-bold text-muted">Groupes internationaux</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- QU'EST-CE QU'UN EMPLOYÉ VIRTUEL -->
+                        <section class="dt-section py-5 py-lg-7">
+                            <div class="container">
+                                <div class="row align-items-center">
+                                    <div class="col-lg-6 mb-5 mb-lg-0">
+                                        <div class="ld-fancy-heading ld-fh-has-fill uppercase mb-3">
+                                            <div class="ld-fh-element h6 rounded-pill py-2 px-3 bg-dim-primary small text-uppercase fw-bold text-primary">Le concept</div>
+                                        </div>
+                                        <h2 class="h1 fw-bold mb-4">
+                                            Un collaborateur qui travaille 
+                                            <span class="text-primary">pendant que vous dormez</span>
+                                        </h2>
+                                        <p class="lead text-muted mb-4">
+                                            Nos employés virtuels sont des profils clés en main, entièrement dédiés à votre entreprise. 
+                                            Ils gèrent vos tâches récurrentes, traitent vos demandes et vous libèrent du temps 
+                                            pour vous concentrer sur l'essentiel.
+                                        </p>
+                                        <ul class="list-unstyled mb-0">
+                                            <li class="d-flex align-items-start mb-3">
+                                                <i class="fa fa-check-circle text-primary mt-1 me-3 fs-5"></i>
+                                                <span><strong>Opérationnel en 24h</strong> — Aucune formation nécessaire</span>
+                                            </li>
+                                            <li class="d-flex align-items-start mb-3">
+                                                <i class="fa fa-check-circle text-primary mt-1 me-3 fs-5"></i>
+                                                <span><strong>Disponible 24h/24, 7j/7</strong> — Week-ends et jours fériés inclus</span>
+                                            </li>
+                                            <li class="d-flex align-items-start mb-3">
+                                                <i class="fa fa-check-circle text-primary mt-1 me-3 fs-5"></i>
+                                                <span><strong>Multi-tâches instantané</strong> — Traite 100 demandes aussi vite qu'une</span>
+                                            </li>
+                                            <li class="d-flex align-items-start">
+                                                <i class="fa fa-check-circle text-primary mt-1 me-3 fs-5"></i>
+                                                <span><strong>Zéro frais caché</strong> — Pas de bureau, pas de charges, pas de congés</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="position-relative">
+                                            <div class="bg-dim-primary rounded-4 p-5">
+                                                <div class="bg-white rounded-4 p-4 shadow-lg">
+                                                    <div class="d-flex align-items-center mb-3">
+                                                        <div class="bg-success rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 12px; height: 12px;"></div>
+                                                        <span class="small text-muted">En ligne maintenant</span>
+                                                    </div>
+                                                    <div class="border-start border-3 border-primary ps-3 mb-3">
+                                                        <p class="mb-1 fw-bold">Votre employé virtuel</p>
+                                                        <p class="small text-muted mb-0">"J'ai traité 47 emails, mis à jour votre CRM et préparé le rapport hebdomadaire. Vous avez 3 demandes urgentes qui nécessitent votre attention."</p>
+                                                    </div>
+                                                    <div class="text-end">
+                                                        <span class="small text-muted">3:42 AM — Pendant votre sommeil</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- PROFILS DISPONIBLES -->
+                        <section id="metiers" class="dt-section bg-light py-5 py-lg-7">
+                            <div class="container">
+                                <div class="text-center mb-5">
+                                    <div class="ld-fancy-heading ld-fh-has-fill uppercase mb-3">
+                                        <div class="ld-fh-element h6 rounded-pill py-2 px-3 bg-white small text-uppercase fw-bold text-primary">Profils disponibles</div>
+                                    </div>
+                                    <h2 class="h1 fw-bold">Quel employé recruter ?</h2>
+                                    <p class="lead text-muted">Choisissez le profil qui correspond à vos besoins. Chaque employé est préconfiguré pour son métier.</p>
+                                </div>
+                                
+                                <div class="row g-4">
+                                    <!-- Assistant Administratif -->
+                                    <div class="col-md-6 col-lg-4">
+                                        <div class="card h-100 border-0 shadow-sm hover-shadow-lg transition-all">
+                                            <div class="card-body p-4">
+                                                <div class="d-flex align-items-center mb-3">
+                                                    <div class="bg-primary bg-opacity-10 rounded-3 p-3 me-3">
+                                                        <i class="fa fa-envelope text-primary fs-4"></i>
+                                                    </div>
+                                                    <h3 class="h5 fw-bold mb-0">Assistant Administratif</h3>
+                                                </div>
+                                                <p class="text-muted mb-3">Gère vos emails, planifie vos rendez-vous, prépare vos documents et suit vos tâches.</p>
+                                                <ul class="list-unstyled small text-muted mb-0">
+                                                    <li class="mb-1">• Tri et réponse aux emails</li>
+                                                    <li class="mb-1">• Gestion d'agenda</li>
+                                                    <li class="mb-1">• Rédaction de documents</li>
+                                                    <li>• Suivi de tâches</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Assistant Commercial -->
+                                    <div class="col-md-6 col-lg-4">
+                                        <div class="card h-100 border-0 shadow-sm hover-shadow-lg transition-all">
+                                            <div class="card-body p-4">
+                                                <div class="d-flex align-items-center mb-3">
+                                                    <div class="bg-success bg-opacity-10 rounded-3 p-3 me-3">
+                                                        <i class="fa fa-handshake text-success fs-4"></i>
+                                                    </div>
+                                                    <h3 class="h5 fw-bold mb-0">Assistant Commercial</h3>
+                                                </div>
+                                                <p class="text-muted mb-3">Qualifie vos leads, prépare vos devis, suit vos opportunités et relance vos prospects.</p>
+                                                <ul class="list-unstyled small text-muted mb-0">
+                                                    <li class="mb-1">• Qualification de leads</li>
+                                                    <li class="mb-1">• Préparation de devis</li>
+                                                    <li class="mb-1">• Suivi commercial</li>
+                                                    <li>• Relances automatiques</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Community Manager -->
+                                    <div class="col-md-6 col-lg-4">
+                                        <div class="card h-100 border-0 shadow-sm hover-shadow-lg transition-all">
+                                            <div class="card-body p-4">
+                                                <div class="d-flex align-items-center mb-3">
+                                                    <div class="bg-info bg-opacity-10 rounded-3 p-3 me-3">
+                                                        <i class="fa fa-share-alt text-info fs-4"></i>
+                                                    </div>
+                                                    <h3 class="h5 fw-bold mb-0">Community Manager</h3>
+                                                </div>
+                                                <p class="text-muted mb-3">Anime vos réseaux sociaux, répond aux commentaires, crée du contenu et analyse vos performances.</p>
+                                                <ul class="list-unstyled small text-muted mb-0">
+                                                    <li class="mb-1">• Publication multi-réseaux</li>
+                                                    <li class="mb-1">• Réponse aux interactions</li>
+                                                    <li class="mb-1">• Veille concurrentielle</li>
+                                                    <li>• Reporting mensuel</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Analyste Data -->
+                                    <div class="col-md-6 col-lg-4">
+                                        <div class="card h-100 border-0 shadow-sm hover-shadow-lg transition-all">
+                                            <div class="card-body p-4">
+                                                <div class="d-flex align-items-center mb-3">
+                                                    <div class="bg-warning bg-opacity-10 rounded-3 p-3 me-3">
+                                                        <i class="fa fa-chart-line text-warning fs-4"></i>
+                                                    </div>
+                                                    <h3 class="h5 fw-bold mb-0">Analyste Data</h3>
+                                                </div>
+                                                <p class="text-muted mb-3">Analyse vos données, crée des tableaux de bord, identifie les tendances et vous aide à décider.</p>
+                                                <ul class="list-unstyled small text-muted mb-0">
+                                                    <li class="mb-1">• Analyse de données</li>
+                                                    <li class="mb-1">• Tableaux de bord</li>
+                                                    <li class="mb-1">• Rapports automatisés</li>
+                                                    <li>• Recommandations</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Chargé de Recrutement -->
+                                    <div class="col-md-6 col-lg-4">
+                                        <div class="card h-100 border-0 shadow-sm hover-shadow-lg transition-all">
+                                            <div class="card-body p-4">
+                                                <div class="d-flex align-items-center mb-3">
+                                                    <div class="bg-danger bg-opacity-10 rounded-3 p-3 me-3">
+                                                        <i class="fa fa-users text-danger fs-4"></i>
+                                                    </div>
+                                                    <h3 class="h5 fw-bold mb-0">Chargé de Recrutement</h3>
+                                                </div>
+                                                <p class="text-muted mb-3">Publie vos offres, pré-sélectionne les candidats, planifie les entretiens et gère votre vivier.</p>
+                                                <ul class="list-unstyled small text-muted mb-0">
+                                                    <li class="mb-1">• Publication d'offres</li>
+                                                    <li class="mb-1">• Pré-sélection CV</li>
+                                                    <li class="mb-1">• Planification entretiens</li>
+                                                    <li>• Gestion de candidatures</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Sur Mesure -->
+                                    <div class="col-md-6 col-lg-4">
+                                        <div class="card h-100 border-0 shadow-sm hover-shadow-lg transition-all bg-primary bg-opacity-5">
+                                            <div class="card-body p-4">
+                                                <div class="d-flex align-items-center mb-3">
+                                                    <div class="bg-primary rounded-3 p-3 me-3">
+                                                        <i class="fa fa-plus text-white fs-4"></i>
+                                                    </div>
+                                                    <h3 class="h5 fw-bold mb-0">Profil Sur Mesure</h3>
+                                                </div>
+                                                <p class="text-muted mb-3">Besoin d'un employé virtuel aux compétences spécifiques ? Nous créons le profil sur mesure.</p>
+                                                <ul class="list-unstyled small text-muted mb-0">
+                                                    <li class="mb-1">• Métiers spécifiques</li>
+                                                    <li class="mb-1">• Workflows personnalisés</li>
+                                                    <li class="mb-1">• Intégrations sur mesure</li>
+                                                    <li>• Formation interne</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- COMPARAISON -->
+                        <section class="dt-section py-5 py-lg-7">
+                            <div class="container">
+                                <div class="text-center mb-5">
+                                    <h2 class="h1 fw-bold">Un employé classique VS un employé virtuel</h2>
+                                </div>
+                                
+                                <div class="row justify-content-center">
+                                    <div class="col-lg-10">
+                                        <div class="table-responsive">
+                                            <table class="table table-borderless">
+                                                <thead>
+                                                    <tr class="border-bottom">
+                                                        <th class="w-50"></th>
+                                                        <th class="text-center text-muted">Employé classique</th>
+                                                        <th class="text-center text-primary fw-bold">Employé virtuel</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr class="border-bottom">
+                                                        <td class="py-3">Disponibilité</td>
+                                                        <td class="text-center py-3">35h/semaine</td>
+                                                        <td class="text-center py-3 fw-bold text-primary">168h/semaine (24/7)</td>
+                                                    </tr>
+                                                    <tr class="border-bottom">
+                                                        <td class="py-3">Temps de réponse moyen</td>
+                                                        <td class="text-center py-3">Plusieurs heures</td>
+                                                        <td class="text-center py-3 fw-bold text-primary">Quelques secondes</td>
+                                                    </tr>
+                                                    <tr class="border-bottom">
+                                                        <td class="py-3">Période d'essai</td>
+                                                        <td class="text-center py-3">3-6 mois</td>
+                                                        <td class="text-center py-3 fw-bold text-primary">24h (satisfait ou remboursé)</td>
+                                                    </tr>
+                                                    <tr class="border-bottom">
+                                                        <td class="py-3">Congés / Absences</td>
+                                                        <td class="text-center py-3">5 semaines + RTT</td>
+                                                        <td class="text-center py-3 fw-bold text-primary">Jamais</td>
+                                                    </tr>
+                                                    <tr class="border-bottom">
+                                                        <td class="py-3">Coût mensuel (charges incluses)</td>
+                                                        <td class="text-center py-3">3 500€ - 6 000€</td>
+                                                        <td class="text-center py-3 fw-bold text-primary">À partir de 999€</td>
+                                                    </tr>
+                                                    <tr class="border-bottom">
+                                                        <td class="py-3">Formation initiale</td>
+                                                        <td class="text-center py-3">3-6 mois</td>
+                                                        <td class="text-center py-3 fw-bold text-primary">Déjà formé (préconfiguré)</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="py-3">Multiplication des tâches</td>
+                                                        <td class="text-center py-3">Une à la fois</td>
+                                                        <td class="text-center py-3 fw-bold text-primary">Illimité simultanément</td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- COMMENT ÇA MARCHE -->
+                        <section class="dt-section bg-dim-primary py-5 py-lg-7">
+                            <div class="container">
+                                <div class="text-center mb-5">
+                                    <h2 class="h1 fw-bold">Comment recruter votre employé virtuel ?</h2>
+                                    <p class="lead text-muted">3 étapes. 24 heures. Zéro complication.</p>
+                                </div>
+                                
+                                <div class="row g-4">
+                                    <div class="col-md-4 text-center">
+                                        <div class="bg-white rounded-4 p-4 h-100 shadow-sm">
+                                            <div class="display-4 fw-bold text-primary mb-3">01</div>
+                                            <h3 class="h5 fw-bold mb-3">Choisissez votre profil</h3>
+                                            <p class="text-muted mb-0">Sélectionnez le métier dont vous avez besoin parmi nos profils disponibles ou demandez un profil sur mesure.</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 text-center">
+                                        <div class="bg-white rounded-4 p-4 h-100 shadow-sm">
+                                            <div class="display-4 fw-bold text-primary mb-3">02</div>
+                                            <h3 class="h5 fw-bold mb-3">On le configure pour vous</h3>
+                                            <p class="text-muted mb-0">Nous adaptons l'employé virtuel à votre entreprise : vos processus, vos outils, votre ton.</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 text-center">
+                                        <div class="bg-white rounded-4 p-4 h-100 shadow-sm">
+                                            <div class="display-4 fw-bold text-primary mb-3">03</div>
+                                            <h3 class="h5 fw-bold mb-3">Il travaille immédiatement</h3>
+                                            <p class="text-muted mb-0">Votre employé virtuel est opérationnel. Vous lui assignez des tâches... il s'occupe du reste.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- TÉMOIGNAGES -->
+                        <section class="dt-section py-5 py-lg-7">
+                            <div class="container">
+                                <div class="text-center mb-5">
+                                    <h2 class="h1 fw-bold">Ils ont recruté. Ils ne regrettent pas.</h2>
+                                </div>
+                                
+                                <div class="row g-4">
+                                    <div class="col-md-4">
+                                        <div class="card h-100 border-0 bg-light">
+                                            <div class="card-body p-4">
+                                                <div class="mb-3 text-warning">
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                </div>
+                                                <p class="mb-3">"Mon assistant virtuel gère 80% de mes emails. Je ne sais plus comment je fais avant. Il répond même à 2h du matin quand des clients étrangers écrivent."</p>
+                                                <p class="fw-bold mb-0">— Marc D.</p>
+                                                <p class="small text-muted">CEO d'une PME e-commerce</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card h-100 border-0 bg-light">
+                                            <div class="card-body p-4">
+                                                <div class="mb-3 text-warning">
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                </div>
+                                                <p class="mb-3">"On a 'recruté' un commercial virtuel pour qualifier nos leads. Résultat : +40% de rendez-vous qualifiés, et nos commerciaux ont enfin le temps de vendre."</p>
+                                                <p class="fw-bold mb-0">— Sophie L.</p>
+                                                <p class="small text-muted">Directrice Commerciale</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card h-100 border-0 bg-light">
+                                            <div class="card-body p-4">
+                                                <div class="mb-3 text-warning">
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                </div>
+                                                <p class="mb-3">"Notre community manager virtuel publie 3x par jour sur 4 réseaux, répond aux commentaires, et nous envoie un rapport chaque lundi. Impeccable."</p>
+                                                <p class="fw-bold mb-0">— Julien B.</p>
+                                                <p class="small text-muted">Fondateur startup</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- CTA SECTION -->
+                        <section id="contact" class="dt-section bg-primary text-white py-5 py-lg-7">
+                            <div class="container">
+                                <div class="row justify-content-center text-center">
+                                    <div class="col-lg-8">
+                                        <h2 class="display-4 fw-bold mb-4">Prêt à recruter votre premier employé virtuel ?</h2>
+                                        <p class="lead mb-5 opacity-75">
+                                            Découvrez comment un employé virtuel peut transformer votre quotidien. 
+                                            Premier mois : satisfait ou remboursé.
+                                        </p>
+                                        <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center">
+                                            <a href="/contactus" class="btn btn-light btn-lg px-5 py-3 rounded-pill fw-bold text-primary">
+                                                Demander une démo gratuite
+                                            </a>
+                                            <a href="mailto:info@walto.be" class="btn btn-outline-light btn-lg px-5 py-3 rounded-pill fw-bold">
+                                                Nous contacter
+                                            </a>
+                                        </div>
+                                        <p class="mt-4 small opacity-75">
+                                            Réponse garantie sous 24h. Sans engagement.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- FAQ -->
+                        <section class="dt-section py-5 py-lg-7 bg-light">
+                            <div class="container">
+                                <div class="text-center mb-5">
+                                    <h2 class="h1 fw-bold">Questions fréquentes</h2>
+                                </div>
+                                
+                                <div class="row justify-content-center">
+                                    <div class="col-lg-8">
+                                        <div class="accordion" id="faqAccordion">
+                                            <div class="accordion-item border-0 mb-3 bg-white rounded-3 shadow-sm">
+                                                <h3 class="accordion-header">
+                                                    <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                                        Comment communique-t-on avec un employé virtuel ?
+                                                    </button>
+                                                </h3>
+                                                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                                    <div class="accordion-body text-muted">
+                                                        Exactement comme avec un employé classique : par email, messages, ou via vos outils internes (Slack, Teams, etc.). Vous lui assignez des tâches, il vous rend compte. La différence ? Il répond instantanément, même à 3h du matin.
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="accordion-item border-0 mb-3 bg-white rounded-3 shadow-sm">
+                                                <h3 class="accordion-header">
+                                                    <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                                        Est-ce que mes données sont sécurisées ?
+                                                    </button>
+                                                </h3>
+                                                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                                    <div class="accordion-body text-muted">
+                                                        Absolument. Votre employé virtuel opère dans un environnement isolé et sécurisé. Aucune donnée n'est partagée avec d'autres clients. Nous pouvons signer des NDAs et adapter la configuration à vos exigences de conformité (RGPD, etc.).
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="accordion-item border-0 mb-3 bg-white rounded-3 shadow-sm">
+                                                <h3 class="accordion-header">
+                                                    <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                                        Que se passe-t-il si ça ne me convient pas ?
+                                                    </button>
+                                                </h3>
+                                                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                                    <div class="accordion-body text-muted">
+                                                        Nous proposons une garantie satisfait ou remboursé sur le premier mois. Si l'employé virtuel ne correspond pas à vos attentes, nous vous remboursons intégralement. Sans justification, sans discussion.
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="accordion-item border-0 bg-white rounded-3 shadow-sm">
+                                                <h3 class="accordion-header">
+                                                    <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                                        Peut-on avoir plusieurs employés virtuels ?
+                                                    </button>
+                                                </h3>
+                                                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                                    <div class="accordion-body text-muted">
+                                                        Bien sûr ! Beaucoup de nos clients ont recruté une équipe complète : un assistant administratif, un commercial et un analyste qui travaillent ensemble. Ils communiquent entre eux et se répartissent les tâches automatiquement.
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                    </div>
+                </t>
+            </t>
+        </field>
+    </record>
+    
+    <!-- Page URL -->
+    <data noupdate="0">
+        <record id="employes_virtuels_page" model="website.page">
+            <field name="url">/employes-virtuels</field>
+            <field name="is_published">True</field>
+            <field name="view_id" ref="employes_virtuels_view"/>
+            <field name="track">True</field>
+            <field name="name">Employés Virtuels</field>
+            <field name="website_meta_title">Employés Virtuels | Walto</field>
+            <field name="website_meta_description">Recrutez des collaborateurs virtuels clés en main. Disponibles 24/7, opérationnels en 24h. Assistant administratif, commercial, community manager...</field>
+        </record>
+    </data>
+</odoo>
